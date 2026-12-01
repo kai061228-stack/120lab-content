@@ -838,7 +838,8 @@
       "category": "健康",
       "reason": "ストック",
       "created": "2026-12-01",
-      "expires": "2026-12-11"
+      "expires": "2026-12-11",
+      "posted": true
     }
   },
   "newsAi": {
