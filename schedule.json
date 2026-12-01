@@ -832,6 +832,13 @@
       "created": "2026-11-26",
       "expires": "2026-12-06",
       "posted": true
+    },
+    "2026-12-01": {
+      "folder": "2026-12-01-news-hannou",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-01",
+      "expires": "2026-12-11"
     }
   },
   "newsAi": {
