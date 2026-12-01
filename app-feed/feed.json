@@ -1,12 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-01",
+  "from": "2026-12-02",
   "days": [
-    {
-      "date": "2026-12-01",
-      "post": null
-    },
     {
       "date": "2026-12-02",
       "post": null
@@ -33,6 +29,10 @@
     },
     {
       "date": "2026-12-08",
+      "post": null
+    },
+    {
+      "date": "2026-12-09",
       "post": null
     }
   ]
