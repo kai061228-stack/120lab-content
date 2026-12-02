@@ -9,7 +9,39 @@
     },
     {
       "date": "2026-12-03",
-      "post": null
+      "post": {
+        "folder": "2026-12-02-danbou-anzen",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "暖房器具を\n安全に使おう",
+        "subtitle": "火災・一酸化炭素・服への着火",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-danbou-anzen/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-danbou-anzen/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-danbou-anzen/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-danbou-anzen/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-danbou-anzen/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-danbou-anzen/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-danbou-anzen/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日から気をつけること",
+          "items": [
+            "まわりを片付ける",
+            "洗濯物を干さない",
+            "給油と就寝前は消す",
+            "1時間に1回換気",
+            "袖の広い服に注意"
+          ],
+          "note": "頭痛や吐き気など、いつもと違うと\n感じたら、すぐに使うのをやめて\n換気しましょう。"
+        },
+        "sources": [
+          "消防庁",
+          "消費者庁",
+          "東京都保健医療局"
+        ],
+        "sourcesText": "参考：消防庁「ストーブの安全な取扱いについて」（消防の動き 2026年1月号）、消費者庁「高齢者の事故を防ぐために」、東京都保健医療局「一酸化炭素中毒に注意しましょう」"
+      }
     },
     {
       "date": "2026-12-04",
