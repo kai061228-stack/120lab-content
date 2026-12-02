@@ -1,12 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-02",
+  "from": "2026-12-03",
   "days": [
-    {
-      "date": "2026-12-02",
-      "post": null
-    },
     {
       "date": "2026-12-03",
       "post": {
@@ -45,27 +41,249 @@
     },
     {
       "date": "2026-12-04",
-      "post": null
+      "post": {
+        "folder": "2026-12-02-okiru-mae",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "起きる前に\n布団で準備",
+        "subtitle": "急に起き上がらないのがコツ",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-okiru-mae/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-okiru-mae/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-okiru-mae/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-okiru-mae/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-okiru-mae/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-okiru-mae/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-okiru-mae/images/07.jpg"
+        ],
+        "summary": {
+          "title": "朝の起き上がり方",
+          "items": [
+            "急に起きない",
+            "布団で背伸び",
+            "つま先を上に",
+            "横向きから起きる",
+            "立つ前にひと呼吸"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "山形県",
+          "日本医師会"
+        ],
+        "sourcesText": "参考：山形県「朝起きたらストレッチ」、日本医師会「めまいがしたらご注意を－高齢者の低血圧－」"
+      }
     },
     {
       "date": "2026-12-05",
-      "post": null
+      "post": {
+        "folder": "2026-12-02-taijouhoushin",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "帯状疱疹と\nワクチン",
+        "subtitle": "65歳から定期接種の対象に",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-taijouhoushin/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-taijouhoushin/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-taijouhoushin/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-taijouhoushin/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-taijouhoushin/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-taijouhoushin/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-taijouhoushin/images/07.jpg"
+        ],
+        "summary": {
+          "title": "知っておきたいこと",
+          "items": [
+            "水ぼうそうのウイルス",
+            "痛みを伴う水ぶくれ",
+            "痛みが残ることも",
+            "70歳代に多い",
+            "65歳から定期接種"
+          ],
+          "note": "費用や接種できる医療機関は、\nお住まいの市町村に\nご確認ください。"
+        },
+        "sources": [
+          "厚生労働省"
+        ],
+        "sourcesText": "参考：厚生労働省「帯状疱疹の予防接種についての説明書」（2025年）、厚生労働省「65歳以上に実施している予防接種」"
+      }
     },
     {
       "date": "2026-12-06",
-      "post": null
+      "post": {
+        "folder": "2026-12-02-teion-yakedo",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "低温やけどに\n気をつけて",
+        "subtitle": "湯たんぽ・カイロ・電気毛布",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-teion-yakedo/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-teion-yakedo/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-teion-yakedo/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-teion-yakedo/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-teion-yakedo/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-teion-yakedo/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-teion-yakedo/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "長く当て続けない",
+            "湯たんぽは出す",
+            "寝るときカイロなし",
+            "電気毛布は低めに",
+            "こたつ寝に注意"
+          ],
+          "note": "見た目より深いこともあります。\n痛みや違和感があれば、\n医療機関を受診しましょう。"
+        },
+        "sources": [
+          "消費者庁",
+          "NITE（製品評価技術基盤機構）"
+        ],
+        "sourcesText": "参考：消費者庁「高齢者のやけどに御注意ください！」（2015年）、NITE（製品評価技術基盤機構）「就寝時の“足元”暖房にご用心！」（2025年）"
+      }
     },
     {
       "date": "2026-12-07",
-      "post": null
+      "post": {
+        "folder": "2026-12-02-guupaa",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "手指の\nグーパー体操",
+        "subtitle": "指がこわばるときに",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-guupaa/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-guupaa/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-guupaa/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-guupaa/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-guupaa/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-guupaa/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-guupaa/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "こわばりに気づく",
+            "グーパー8回",
+            "手首を回す",
+            "大きく呼吸",
+            "毎日少しずつ"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "生駒市",
+          "茨城県立健康プラザ"
+        ],
+        "sourcesText": "参考：生駒市「基本の体操」、茨城県立健康プラザ「介護予防のためのシルバーリハビリ体操」"
+      }
     },
     {
       "date": "2026-12-08",
-      "post": null
+      "post": {
+        "folder": "2026-12-02-kansou-hada",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "冬の肌の\n乾燥とかゆみ",
+        "subtitle": "皮脂欠乏症を知ろう",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kansou-hada/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kansou-hada/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kansou-hada/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kansou-hada/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kansou-hada/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kansou-hada/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kansou-hada/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "冬は乾燥に注意",
+            "すね・背中を確認",
+            "お湯はぬるめ短め",
+            "泡でやさしく洗う",
+            "入浴後に保湿"
+          ],
+          "note": "かいて湿疹になったときは、\n早めに皮膚科などに\nご相談ください。"
+        },
+        "sources": [
+          "日本皮膚科学会",
+          "健康長寿ネット"
+        ],
+        "sourcesText": "参考：日本皮膚科学会「皮脂欠乏症診療の手引き2021」、健康長寿ネット「老人性乾皮症」"
+      }
     },
     {
       "date": "2026-12-09",
-      "post": null
+      "post": {
+        "folder": "2026-12-02-nenmatsu-iryou",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "年末年始の\n受診の備え",
+        "subtitle": "薬の残りと休日の相談先",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-nenmatsu-iryou/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-nenmatsu-iryou/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-nenmatsu-iryou/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-nenmatsu-iryou/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-nenmatsu-iryou/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-nenmatsu-iryou/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-nenmatsu-iryou/images/07.jpg"
+        ],
+        "summary": {
+          "title": "年末までに確かめること",
+          "items": [
+            "診療体制が違う",
+            "休みの日を確認",
+            "薬の残りを確認",
+            "迷ったら#7119",
+            "お薬手帳を準備"
+          ],
+          "note": "休日に開いている医療機関は、\nお住まいの自治体の案内で\n確かめられます。"
+        },
+        "sources": [
+          "厚生労働省",
+          "消防庁",
+          "北海道・高知県の年末年始の医療案内"
+        ],
+        "sourcesText": "参考：厚生労働省「年末年始に向けた皆さまへのお願い」「救急車の適正利用について」、消防庁「救急安心センター事業（♯7119）ってナニ？」、北海道・高知県の年末年始の医療案内"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "post": {
+        "folder": "2026-12-02-kubi-stretch",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "首まわりを\nほぐそう",
+        "subtitle": "座ったままできるストレッチ",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kubi-stretch/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kubi-stretch/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kubi-stretch/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kubi-stretch/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kubi-stretch/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kubi-stretch/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-02-kubi-stretch/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "ゆっくり動かす",
+            "横に倒して10秒",
+            "振り向いて10秒",
+            "上下は4秒ずつ",
+            "息を止めない"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "土浦市",
+          "生駒市",
+          "名古屋市"
+        ],
+        "sourcesText": "参考：土浦市「フレイル予防啓発講座」資料、生駒市「基本の体操」、名古屋市「首をほぐす運動」"
+      }
     }
   ]
 }

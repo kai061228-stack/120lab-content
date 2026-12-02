@@ -376,6 +376,61 @@
       "folder": "2026-12-02-danbou-anzen",
       "category": "啓発",
       "reason": "日付指定"
+    },
+    "2026-12-04": {
+      "folder": "2026-12-02-okiru-mae",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2026-12-05": {
+      "folder": "2026-12-02-taijouhoushin",
+      "category": "知識",
+      "reason": "日付指定"
+    },
+    "2026-12-06": {
+      "folder": "2026-12-02-teion-yakedo",
+      "category": "啓発",
+      "reason": "日付指定"
+    },
+    "2026-12-07": {
+      "folder": "2026-12-02-guupaa",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2026-12-08": {
+      "folder": "2026-12-02-kansou-hada",
+      "category": "知識",
+      "reason": "日付指定"
+    },
+    "2026-12-09": {
+      "folder": "2026-12-02-nenmatsu-iryou",
+      "category": "啓発",
+      "reason": "日付指定"
+    },
+    "2026-12-10": {
+      "folder": "2026-12-02-kubi-stretch",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2026-12-11": {
+      "folder": "2026-12-02-norovirus",
+      "category": "知識",
+      "reason": "日付指定"
+    },
+    "2026-12-12": {
+      "folder": "2026-12-02-outbutsu",
+      "category": "啓発",
+      "reason": "日付指定"
+    },
+    "2026-12-13": {
+      "folder": "2026-12-02-yoko-ashiage",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2026-12-14": {
+      "folder": "2026-12-02-shinkin-kousoku",
+      "category": "知識",
+      "reason": "日付指定"
     }
   },
   "evening": {
