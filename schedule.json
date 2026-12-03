@@ -909,6 +909,13 @@
       "created": "2026-12-01",
       "expires": "2026-12-11",
       "posted": true
+    },
+    "2026-12-04": {
+      "folder": "2026-12-03-news-sabishisa",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-03",
+      "expires": "2026-12-13"
     }
   },
   "newsAi": {
