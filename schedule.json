@@ -708,6 +708,13 @@
       "created": "2026-11-25",
       "expires": "2026-12-05",
       "posted": true
+    },
+    "2026-12-04": {
+      "folder": "2026-12-03-news-yakin",
+      "category": "医療・介護",
+      "reason": "ストック",
+      "created": "2026-12-03",
+      "expires": "2026-12-13"
     }
   },
   "newsHealth": {
