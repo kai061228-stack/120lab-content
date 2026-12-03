@@ -1,44 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-03",
+  "from": "2026-12-04",
   "days": [
-    {
-      "date": "2026-12-03",
-      "post": {
-        "folder": "2026-12-02-danbou-anzen",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "暖房器具を\n安全に使おう",
-        "subtitle": "火災・一酸化炭素・服への着火",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/0a29253cde52bc823fcbf9aea28451f663de319e/posts/2026-12-02-danbou-anzen/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/0a29253cde52bc823fcbf9aea28451f663de319e/posts/2026-12-02-danbou-anzen/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/0a29253cde52bc823fcbf9aea28451f663de319e/posts/2026-12-02-danbou-anzen/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/0a29253cde52bc823fcbf9aea28451f663de319e/posts/2026-12-02-danbou-anzen/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/0a29253cde52bc823fcbf9aea28451f663de319e/posts/2026-12-02-danbou-anzen/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/0a29253cde52bc823fcbf9aea28451f663de319e/posts/2026-12-02-danbou-anzen/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/0a29253cde52bc823fcbf9aea28451f663de319e/posts/2026-12-02-danbou-anzen/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日から気をつけること",
-          "items": [
-            "まわりを片付ける",
-            "洗濯物を干さない",
-            "給油と就寝前は消す",
-            "1時間に1回換気",
-            "袖の広い服に注意"
-          ],
-          "note": "頭痛や吐き気など、いつもと違うと\n感じたら、すぐに使うのをやめて\n換気しましょう。"
-        },
-        "sources": [
-          "消防庁",
-          "消費者庁",
-          "東京都保健医療局"
-        ],
-        "sourcesText": "参考：消防庁「ストーブの安全な取扱いについて」（消防の動き 2026年1月号）、消費者庁「高齢者の事故を防ぐために」、東京都保健医療局「一酸化炭素中毒に注意しましょう」"
-      }
-    },
     {
       "date": "2026-12-04",
       "post": {
@@ -283,6 +247,40 @@
           "名古屋市"
         ],
         "sourcesText": "参考：土浦市「フレイル予防啓発講座」資料、生駒市「基本の体操」、名古屋市「首をほぐす運動」"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "post": {
+        "folder": "2026-12-02-norovirus",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "冬に多い\nノロウイルス",
+        "subtitle": "高齢の方は脱水に注意",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/07.jpg"
+        ],
+        "summary": {
+          "title": "知っておきたいこと",
+          "items": [
+            "冬に流行",
+            "吐き気・下痢",
+            "水分と栄養を",
+            "下痢止めは控える",
+            "治っても手洗い"
+          ],
+          "note": "水分がとれないときや\n脱水がひどいときは、\n医療機関にご相談ください。"
+        },
+        "sources": [
+          "厚生労働省"
+        ],
+        "sourcesText": "参考：厚生労働省「ノロウイルスに関するQ&A」（2021年改定）"
       }
     }
   ]
