@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-04",
+  "from": "2026-12-05",
   "days": [
-    {
-      "date": "2026-12-04",
-      "post": {
-        "folder": "2026-12-02-okiru-mae",
-        "category": "運動",
-        "categoryKey": "exercise",
-        "title": "起きる前に\n布団で準備",
-        "subtitle": "急に起き上がらないのがコツ",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-okiru-mae/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-okiru-mae/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-okiru-mae/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-okiru-mae/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-okiru-mae/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-okiru-mae/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-okiru-mae/images/07.jpg"
-        ],
-        "summary": {
-          "title": "朝の起き上がり方",
-          "items": [
-            "急に起きない",
-            "布団で背伸び",
-            "つま先を上に",
-            "横向きから起きる",
-            "立つ前にひと呼吸"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "山形県",
-          "日本医師会"
-        ],
-        "sourcesText": "参考：山形県「朝起きたらストレッチ」、日本医師会「めまいがしたらご注意を－高齢者の低血圧－」"
-      }
-    },
     {
       "date": "2026-12-05",
       "post": {
@@ -281,6 +246,42 @@
           "厚生労働省"
         ],
         "sourcesText": "参考：厚生労働省「ノロウイルスに関するQ&A」（2021年改定）"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "post": {
+        "folder": "2026-12-02-outbutsu",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "吐いたものの\n片付け方",
+        "subtitle": "家族にうつさないために",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-outbutsu/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-outbutsu/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-outbutsu/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-outbutsu/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-outbutsu/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-outbutsu/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-outbutsu/images/07.jpg"
+        ],
+        "summary": {
+          "title": "片付けの手順",
+          "items": [
+            "乾く前に・換気",
+            "手袋とマスク",
+            "外側から内側へ",
+            "塩素系で消毒",
+            "密閉して手洗い"
+          ],
+          "note": "塩素系の液は、酸性の洗剤と\n混ぜないでください。"
+        },
+        "sources": [
+          "厚生労働省",
+          "高知県",
+          "岐阜市"
+        ],
+        "sourcesText": "参考：厚生労働省「ノロウイルスに関するQ&A」（2021年改定）、厚生労働省「介護現場における感染対策の手引き（第3版）」（2023年）、高知県「次亜塩素酸ナトリウムが有効です。」、岐阜市「ノロウイルスによる食中毒」"
       }
     }
   ]
