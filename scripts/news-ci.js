@@ -2,7 +2,9 @@
 // GitHub Actions の news-preview.yml と news-publish.yml から使う
 //   node scripts/news-ci.js folders < 変更したファイルの一覧   → 健康ニュースのフォルダ名（1行に1つ。投稿済みは除く）
 //   node scripts/news-ci.js comment フォルダ名               → プレビューのコメント（Markdown）
-//   node scripts/news-ci.js timing                           → 今（日本時間）投稿してよいか（now / wait 秒数 / pending 投稿する時刻）
+//   node scripts/news-ci.js timing [フォルダ名]               → 今（日本時間）投稿してよいか（now / wait 秒数 / pending 投稿する時刻）
+//   node scripts/news-ci.js title フォルダ名                  → プルリクエストのタイトル
+// 食べるラボ（"category": "食べるラボ"）も同じ流れ（プレビュー → マージで投稿）で扱う。YouTube には上げない
 //   node scripts/news-ci.js pending                          → 翌朝7時待ちで、投稿する時刻になったフォルダ名
 //   node scripts/news-ci.js links フォルダ名                  → 投稿のリンク（Markdown）
 //   node scripts/news-ci.js stock フォルダ名                  → ストック式のニュース（"newsCategory" あり）なら、マージしたときのコメント（Markdown）。ちがえば何も出さない
@@ -17,10 +19,21 @@ const { buildTitle } = require('./youtube');
 
 const PENDING = 'news-pending.json';
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-const isNews = (folder) => {
+// プレビューして、マージで投稿するもの：健康ニュース（news）と食べるラボ（taberu）
+const kindOf = (folder) => {
   const f = path.join(POSTS, folder, 'post.json');
-  return fs.existsSync(f) && catKey(read(f).category) === 'news';
+  if (!folder || !fs.existsSync(f)) return null;
+  const k = catKey(read(f).category);
+  return k === 'news' || k === 'taberu' ? k : null;
 };
+const isNews = (folder) => Boolean(kindOf(folder));
+const KIND_LABEL = { news: '健康ニュース', taberu: '食べるラボ' };
+// プルリクエストのタイトル
+function title(folder) {
+  const post = read(path.join(POSTS, folder, 'post.json'));
+  if (kindOf(folder) === 'taberu') return `食べるラボ：${(post.shop && post.shop.name) || folder}`;
+  return '健康ニュース：' + String(post.cover.title).replace(/\n/g, '');
+}
 const posted = (folder) => fs.existsSync(path.join(POSTS, folder, 'posted.json'));
 // ストック式のニュース（"newsCategory" で分野が決まっているもの）の枠。ちがえば null
 const stockSlot = (post) => NEWS_SLOT[post.newsCategory] || null;
@@ -72,14 +85,16 @@ function jst(now = new Date()) {
 }
 
 // 投稿する時間の決まり
-//   22:00〜翌6:00 → 翌朝7:00（pending）／19:30〜20:30 → 20:30 まで待つ（wait）／それ以外 → すぐ（now）
-function timing(now = new Date()) {
+//   健康ニュース：22:00〜翌6:00 → 翌朝7:00（pending）／19:30〜20:30 → 20:30 まで待つ（wait）／それ以外 → すぐ（now）
+//   食べるラボ：22:00〜翌10:00 → 11:00（お昼ごはんの前。pending）／19:30〜20:30 → 20:30 まで待つ／それ以外 → すぐ
+function timing(now = new Date(), kind = 'news') {
   const { min, t } = jst(now);
-  if (min >= 22 * 60 || min < 6 * 60) {
+  const [until, hh] = kind === 'taberu' ? [10, '11'] : [6, '07'];
+  if (min >= 22 * 60 || min < until * 60) {
     const day = new Date(t);
     if (min >= 22 * 60) day.setUTCDate(day.getUTCDate() + 1);
     const ymd = day.toISOString().slice(0, 10);
-    return { action: 'pending', postAt: `${ymd}T07:00:00+09:00`, label: `${ymd} 7:00` };
+    return { action: 'pending', postAt: `${ymd}T${hh}:00:00+09:00`, label: `${ymd} ${+hh}:00` };
   }
   if (min >= 19 * 60 + 30 && min < 20 * 60 + 30) {
     const wait = (20 * 60 + 30 - min) * 60 - t.getUTCSeconds();
@@ -114,11 +129,15 @@ function comment(folder) {
   try { threads = fs.existsSync(tf) ? read(tf) : buildThreadTexts(post); } catch (e) { threads = []; threadsNote = '⚠ 作れませんでした：' + e.message; }
   const dry = process.env.DRY_OK === 'success' ? '✅ 画像URL・トークンの確認：問題なし' : `⚠ 画像URL・トークンの確認：失敗（${process.env.DRY_OK || '未実行'}）。Actions のログを確認してください`;
 
+  const taberu = kindOf(folder) === 'taberu';
   const out = [
     '<!-- news-preview -->',
-    `## 📰 健康ニュースのプレビュー：${folder}`,
+    taberu ? `## 🍚 食べるラボのプレビュー：${folder}` : `## 📰 健康ニュースのプレビュー：${folder}`,
     `- ${dry}`,
-    ...(stockSlot(post) ? [
+    ...(taberu ? [
+      '- マージすると Instagram（カルーセル・リール）と Threads に投稿します（YouTube には上げません）',
+      '- 投稿する時間：22時〜翌10時のマージは11時、19時30分〜20時30分のマージは20時30分、それ以外はすぐ',
+    ] : stockSlot(post) ? [
       `- 分野：${post.newsCategory}（作った日 ${post.created || folder.slice(0, 10)}）／アプリ：${onApp(post) ? '載せる' : '載せない'}`,
       `- マージすると、すぐ Instagram・Threads に投稿します（YouTube には上げません）${onApp(post) ? `。アプリには ${appStart(post, folder)} の0時から載せます` : ''}`,
     ] : [
@@ -138,9 +157,7 @@ function comment(folder) {
     `### Threads（${threadsNote}）`,
     ...threads.map((t, i) => `**${i + 1}投稿目**（${[...t].length}字）\n${block(t)}`),
     '',
-    '### YouTube ショートのタイトル',
-    block(buildTitle(post)),
-    '',
+    ...(taberu ? [] : ['### YouTube ショートのタイトル', block(buildTitle(post)), '']),
     `<sub>コミット ${sha.slice(0, 7)} のプレビュー。直したいときは、同じブランチに push すると作り直されます。</sub>`,
   ];
   return out.join('\n');
@@ -175,7 +192,8 @@ async function links(folder) {
   else lines.push(`- ⚠ Instagram リール：投稿されていません${rec.reelError ? '（' + rec.reelError + '）' : ''}`);
   if (th && th.ids && th.ids.length >= 3) lines.push(`- Threads（3投稿）：${th.permalink || th.ids.join(', ')}`);
   else lines.push(`- ⚠ Threads：途中で止まりました（${th && th.ids ? th.ids.length : 0}/3）。続きは自動では出しません。出すときは Claude に「Threads の続きを出して」と頼むか、ワークフロー「Threads 連投」を folder=${folder} で実行してください`);
-  if (stockSlot(read(path.join(dir, 'post.json')))) lines.push('- YouTube ショート：上げません（気になるニュース）');
+  if (kindOf(folder) === 'taberu') lines.push('- YouTube ショート：上げません（食べるラボ）');
+  else if (stockSlot(read(path.join(dir, 'post.json')))) lines.push('- YouTube ショート：上げません（気になるニュース）');
   else if (rec.youtubeId) lines.push(`- YouTube ショート：https://youtu.be/${rec.youtubeId}（${rec.youtubePrivacy || ''}）`);
   else lines.push(`- ⚠ YouTube ショート：アップロードされていません${rec.youtubeError ? '（' + rec.youtubeError + '）' : ''}`);
   return lines.join('\n');
@@ -186,14 +204,16 @@ async function main() {
   if (cmd === 'folders') console.log(folders(fs.readFileSync(0, 'utf8')).join('\n'));
   else if (cmd === 'comment') console.log(comment(arg));
   else if (cmd === 'timing') {
-    const r = timing();
+    const r = timing(new Date(), kindOf(arg) || 'news');
     console.log(`action=${r.action}\nwait=${r.wait || 0}\npost_at=${r.postAt || ''}\nlabel=${r.label}`);
   } else if (cmd === 'pending') console.log(pending().join('\n'));
   else if (cmd === 'links') console.log(await links(arg));
+  else if (cmd === 'title') console.log(title(arg));
+  else if (cmd === 'kind') console.log(kindOf(arg) || '');
   else if (cmd === 'stock') { const s = stock(arg); if (s) console.log(s); }
   else if (cmd === 'slot') { const s = stockSlot(read(path.join(POSTS, arg, 'post.json'))); if (s) console.log(s); }
-  else throw new Error('使い方: node scripts/news-ci.js folders|comment|timing|pending|links|stock|slot [フォルダ名]');
+  else throw new Error('使い方: node scripts/news-ci.js folders|comment|timing|pending|links|stock|slot|title|kind [フォルダ名]');
 }
 
-module.exports = { folders, timing, pending, comment, links, stock, stockPlan, PENDING };
+module.exports = { folders, timing, pending, comment, links, stock, stockPlan, title, kindOf, PENDING };
 if (require.main === module) main().catch((e) => { console.error('✖ ' + e.message); process.exit(1); });

@@ -6,18 +6,18 @@ const path = require('path');
 const POSTS = path.join(__dirname, '..', 'posts');
 // 朝5時の枠：運動 → 知識 → 啓発 のローテーション
 const ORDER = ['exercise', 'knowledge', 'awareness'];
-const LABEL = { exercise: '運動', knowledge: '知識', awareness: '啓発', nutrition: '栄養', news: '健康ニュース' };
+const LABEL = { exercise: '運動', knowledge: '知識', awareness: '啓発', nutrition: '栄養', news: '健康ニュース', taberu: '食べるラボ' };
 const CAT = { '運動': 'exercise', '運動系': 'exercise', '知識': 'knowledge', '知識系': 'knowledge', '啓発': 'awareness', '啓発系': 'awareness' };
 // 20時の枠：運動・知識・啓発以外のイレギュラー発信（栄養枠・○○week など）。色やBGMを決めてあるものはここに書く
-const SPECIAL = { '栄養': 'nutrition', '健康ニュース': 'news' };
+const SPECIAL = { '栄養': 'nutrition', '健康ニュース': 'news', '食べるラボ': 'taberu' };
 // カテゴリーごとのひな形（templates/○○.html）。書いていないカテゴリーは carousel
-const TEMPLATE = { news: 'news' };
+const TEMPLATE = { news: 'news', taberu: 'taberu' };
 
 // カテゴリー名 → 英語キー（運動・知識・啓発と SPECIAL 以外は 'special'）
 const catKey = (category) => CAT[category] || SPECIAL[category] || 'special';
 // 投稿する枠：'morning'（朝5時）か 'evening'（20時）
 const slotOf = (category) => (CAT[category] ? 'morning' : 'evening');
-const SLOTS = { morning: '朝5時', evening: '20時', 'news-care': '20時15分（医療・介護ニュース）', 'news-health': '20時30分（健康ニュース）', 'news-ai': '20時45分（AIニュース）' };
+const SLOTS = { morning: '朝5時', evening: '20時', 'news-care': '20時15分（医療・介護ニュース）', 'news-health': '20時30分（健康ニュース）', 'news-ai': '20時45分（AIニュース）', taberu: '食べるラボ（プルリクエストのマージで投稿）' };
 
 // 気になるニュース（ストック式）：post.json の "newsCategory" で枠が決まる（"newsCategory" がない健康ニュースは今までどおり20時の枠）
 //   time は投稿する時刻（日本時間・0時からの分）。作った日に入れられるのは、この時刻より前だけ（過ぎていたら翌日から）
@@ -30,7 +30,8 @@ const NEWS_SLOT = Object.fromEntries(Object.entries(NEWS).map(([k, v]) => [v.lab
 const NEWS_LIFE = 10; // 賞味期限：作った日から10日後まで投稿する（10/21に作ったら10/31まで）
 const APP_NEWS_DAYS = 10; // アプリ：作った日の翌日から、その10日後まで表示する
 // 投稿する枠（post.json 全体から決める）
-const slotOfPost = (post) => NEWS_SLOT[post.newsCategory] || slotOf(post.category);
+//   食べるラボ（"category": "食べるラボ"）は予定表に入れない専用の枠。プルリクエストをマージしたときだけ投稿する
+const slotOfPost = (post) => (catKey(post.category) === 'taberu' ? 'taberu' : NEWS_SLOT[post.newsCategory] || slotOf(post.category));
 
 const jstDate = (d = new Date()) => new Date(new Date(d).getTime() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 // 日本時間の0時からの分

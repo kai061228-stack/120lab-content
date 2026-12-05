@@ -5,12 +5,13 @@ name: 健康ニュースのプレビュー
 # ・render して画像をブランチにコミットし、dry_run（画像URL・トークンの確認）を行う
 # ・リール動画を作ってプレビュー用のリリース（news-preview-フォルダ名）に置く
 # ・画像・動画のリンク・キャプション・Threads の文を、プルリクエストのコメントに貼る（2回目からは上書き）
-# 健康ニュース（category が "健康ニュース"）のフォルダが変わっていないときは、何もしない
+# 健康ニュース（category が "健康ニュース"）・食べるラボ（"食べるラボ"）のフォルダが変わっていないときは、何もしない
 # ボット（このワークフロー）の push ではもう一度動かないので、繰り返しにはならない
 on:
   push:
     # クラウドの Claude Code は claude/ のブランチに push することがあるため、両方を見る
-    branches: ['news/**', 'claude/**']
+    # 食べるラボは taberu/ のブランチ
+    branches: ['news/**', 'claude/**', 'taberu/**']
     paths: ['posts/**']
   workflow_dispatch:
 
@@ -54,10 +55,12 @@ jobs:
         env:
           FOLDER: ${{ steps.find.outputs.folder }}
         run: |
+          # 食べるラボ：スマホの大きな写真を縮めて、向きを直す（すでに小さい写真はそのまま）
+          if [ "$(node scripts/news-ci.js kind "$FOLDER")" = "taberu" ]; then node scripts/taberu-photo.js "posts/$FOLDER"; fi
           npm run render -- "posts/$FOLDER"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "posts/$FOLDER/images" "posts/$FOLDER/caption.txt"
+          git add "posts/$FOLDER"
           if git diff --cached --quiet; then echo "画像の変更なし"; else git commit -m "プレビュー：画像を作り直す（$FOLDER）" && git push origin "HEAD:$BRANCH"; fi
           echo "SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: プルリクエストを用意する
@@ -68,8 +71,8 @@ jobs:
         run: |
           num=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
           if [ -z "$num" ]; then
-            title=$(node -e "const p=require('./posts/$FOLDER/post.json');console.log('健康ニュース：'+p.cover.title.replace(/\n/g,''))")
-            gh pr create --base main --head "$BRANCH" --title "$title" --body "posts/$FOLDER の健康ニュースです。プレビューはコメントに貼ります。マージすると本番で投稿します。"
+            title=$(node scripts/news-ci.js title "$FOLDER")
+            gh pr create --base main --head "$BRANCH" --title "$title" --body "posts/$FOLDER の投稿です。プレビューはコメントに貼ります。マージすると本番で投稿します。"
             num=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
           fi
           echo "プルリクエスト #$num"

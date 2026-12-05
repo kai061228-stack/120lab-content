@@ -91,7 +91,45 @@ function check(texts) {
   return texts;
 }
 
+// 食べるラボ（お店の紹介）：post.json の shop・access・comment・nutrition から3つの文章を組み立てる
+//   1投稿目：キャプション冒頭の一言＋お店の名前・料理＋ひとこと感想＋トピックタグ1つ＋BGMクレジット
+//   2投稿目：お店の情報（住所・営業時間・定休日・価格帯）＋おでかけチェック＋訪問日
+//   3投稿目：栄養ポイント＋参考＋お出かけ前の確認のお願い
+function buildTaberuThreadTexts(post) {
+  const shop = post.shop || {};
+  const lines = post.caption.split('\n').map((l) => l.trim());
+  const opening = lines.find((l) => l) || '';
+  const tag = topicTag(post, '食べるラボ');
+  const ymd = String(post.visited || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  const visited = ymd ? `${ymd[1]}年${+ymd[2]}月${+ymd[3]}日` : '';
+  const n = post.nutrition || {};
+
+  const t1 = [
+    opening,
+    [`【120歳まで食べるラボ】${shop.name}${shop.area ? `（${shop.area}）` : ''}`, post.dish ? oneLine(post.dish) : ''].filter(Boolean).join('\n'),
+    oneLine(post.comment || ''),
+    [tag, BGM_CREDIT].filter(Boolean).join('\n'),
+  ].filter(Boolean).join('\n\n');
+
+  const info = [['住所', shop.address], ['営業時間', shop.hours], ['定休日', shop.holiday], ['価格帯', shop.price]]
+    .filter(([, v]) => v).map(([k, v]) => `${k}：${oneLine(v)}`).join('\n');
+  const t2 = [
+    '▼お店の情報\n' + info,
+    (post.access || []).length ? '▼おでかけチェック（○あり △一部 ✕なし）\n' + post.access.map((a) => `${a.mark} ${oneLine(a.label)}`).join('\n') : '',
+    visited ? `※${visited}訪問時の情報です` : '',
+  ].filter(Boolean).join('\n\n');
+
+  const t3 = [
+    n.text ? '▼栄養ポイント\n' + oneLine(n.text) : '',
+    n.source ? `参考：${n.source}` : '',
+    '営業時間・定休日は変わることがあります。お出かけ前にお店へご確認ください。',
+  ].filter(Boolean).join('\n\n');
+
+  return check([t1, t2, t3]);
+}
+
 function buildThreadTexts(post) {
+  if (post.category === '食べるラボ') return buildTaberuThreadTexts(post);
   if (Array.isArray(post.slides)) return buildNewsThreadTexts(post);
   const lines = post.caption.split('\n').map((l) => l.trim());
   const question = lines.find((l) => l) || oneLine(post.cover.title);

@@ -6,7 +6,7 @@
 //   DRY_RUN=1 を付けると、タイトル・説明・動画の長さを表示するだけでアップロードしない（DATE=YYYY-MM-DD でその日の予定を確認できる）
 // 動画は同じ実行の中でリール用に作った posts/フォルダ名/reel.mp4 を使う（なければ作る）
 // アップロード後は posted.json に youtubeId を記録する（記録があればアップロードしない）
-// 気になるニュース（ストック式。post.json に "newsCategory" があるもの）はアップロードしない
+// 気になるニュース（ストック式。post.json に "newsCategory" があるもの）と食べるラボはアップロードしない
 // YT_OUT_DIR があれば、動画・タイトル・説明文をそこに書き出す（Actions の成果物として手動投稿に使う）
 // 必要な環境変数: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN（npm run youtube-auth で取得）
 //                YT_PRIVACY（private / unlisted / public。初期値は private）
@@ -189,6 +189,7 @@ async function main() {
   const post = JSON.parse(fs.readFileSync(path.join(dir, 'post.json'), 'utf8'));
   // 気になるニュース（ストック式）は、YouTube の上限に余裕を持たせるため Instagram・Threads だけにする
   if (NEWS_SLOT[post.newsCategory]) { console.log(`▼ ${folder}：気になるニュース（${post.newsCategory}）は YouTube にはアップロードしません`); return; }
+  if (post.category === '食べるラボ') { console.log(`▼ ${folder}：食べるラボは YouTube にはアップロードしません`); return; }
   // post.json に "youtube": false がある投稿（アプリ紹介など）は YouTube に上げない
   if (post.youtube === false) { console.log(`▼ ${folder}：post.json の youtube: false のため、YouTube にはアップロードしません`); return; }
   const caption = fs.readFileSync(path.join(dir, 'caption.txt'), 'utf8').trim();
