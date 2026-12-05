@@ -106,7 +106,7 @@ function buildTaberuThreadTexts(post) {
 
   const t1 = [
     opening,
-    [`【120歳まで食べるラボ】${shop.name}${shop.area ? `（${shop.area}）` : ''}`, post.dish ? oneLine(post.dish) : ''].filter(Boolean).join('\n'),
+    [`【120歳まで食べるラボ】${[shop.name, shop.branch].filter(Boolean).join(' ')}${shop.area ? `（${shop.area}）` : ''}`, post.dish ? oneLine(post.dish) : ''].filter(Boolean).join('\n'),
     oneLine(post.comment || ''),
     [tag, BGM_CREDIT].filter(Boolean).join('\n'),
   ].filter(Boolean).join('\n\n');

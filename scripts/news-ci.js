@@ -31,7 +31,7 @@ const KIND_LABEL = { news: '健康ニュース', taberu: '食べるラボ' };
 // プルリクエストのタイトル
 function title(folder) {
   const post = read(path.join(POSTS, folder, 'post.json'));
-  if (kindOf(folder) === 'taberu') return `食べるラボ：${(post.shop && post.shop.name) || folder}`;
+  if (kindOf(folder) === 'taberu') return `食べるラボ：${[post.shop && post.shop.name, post.shop && post.shop.branch].filter(Boolean).join(' ') || folder}`;
   return '健康ニュース：' + String(post.cover.title).replace(/\n/g, '');
 }
 const posted = (folder) => fs.existsSync(path.join(POSTS, folder, 'posted.json'));
