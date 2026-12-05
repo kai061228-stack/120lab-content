@@ -1,42 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-05",
+  "from": "2026-12-06",
   "days": [
-    {
-      "date": "2026-12-05",
-      "post": {
-        "folder": "2026-12-02-taijouhoushin",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "帯状疱疹と\nワクチン",
-        "subtitle": "65歳から定期接種の対象に",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-taijouhoushin/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-taijouhoushin/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-taijouhoushin/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-taijouhoushin/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-taijouhoushin/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-taijouhoushin/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-taijouhoushin/images/07.jpg"
-        ],
-        "summary": {
-          "title": "知っておきたいこと",
-          "items": [
-            "水ぼうそうのウイルス",
-            "痛みを伴う水ぶくれ",
-            "痛みが残ることも",
-            "70歳代に多い",
-            "65歳から定期接種"
-          ],
-          "note": "費用や接種できる医療機関は、\nお住まいの市町村に\nご確認ください。"
-        },
-        "sources": [
-          "厚生労働省"
-        ],
-        "sourcesText": "参考：厚生労働省「帯状疱疹の予防接種についての説明書」（2025年）、厚生労働省「65歳以上に実施している予防接種」"
-      }
-    },
     {
       "date": "2026-12-06",
       "post": {
@@ -282,6 +248,41 @@
           "岐阜市"
         ],
         "sourcesText": "参考：厚生労働省「ノロウイルスに関するQ&A」（2021年改定）、厚生労働省「介護現場における感染対策の手引き（第3版）」（2023年）、高知県「次亜塩素酸ナトリウムが有効です。」、岐阜市「ノロウイルスによる食中毒」"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "post": {
+        "folder": "2026-12-02-yoko-ashiage",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "横に足上げで\nお尻を鍛える",
+        "subtitle": "いすの背につかまって行う",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "足の筋力が大切",
+            "お尻の横を使う",
+            "つかまって立つ",
+            "横に上げて5秒",
+            "左右10回ずつ"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "健康長寿ネット",
+          "土浦市"
+        ],
+        "sourcesText": "参考：健康長寿ネット「レジスタンス運動の効果と方法」「高齢者の転倒予防」、土浦市「足腰の筋力アップ」"
       }
     }
   ]
