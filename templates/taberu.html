@@ -25,7 +25,7 @@
   .slide.active { display: flex; }
   .slide > * { flex-shrink: 0; }
   /* 日本語を文節で折り返す（「ふ／くろう亭」のような切れ方を防ぐ） */
-  h1, .dish, .bubble, .text, .chk span { word-break: auto-phrase; }
+  h1, .branch, .dish, .bubble, .text, .chk span, .tr div { word-break: auto-phrase; }
   .top { display: flex; justify-content: space-between; align-items: center; }
   .pill { background: var(--tomato); color: #fff; font-weight: 900; border-radius: 999px; white-space: nowrap; }
   .page { font-size: 28px; font-weight: 700; color: var(--muted); }
@@ -46,6 +46,8 @@
   .cover .fit { display: flex; flex-direction: column; gap: 12px; min-width: 0; flex: 1; }
   .cover .area { display: flex; align-items: center; gap: 8px; font-size: 32px; font-weight: 700; color: var(--muted); }
   .cover h1 { font-size: 84px; font-weight: 900; line-height: 1.15; }
+  /* 支店名（shop.branch）は店名の下に小さめに */
+  .cover .branch { font-size: 44px; font-weight: 900; line-height: 1.25; margin-top: -4px; }
   .cover .dish { font-size: 40px; font-weight: 700; color: var(--tomato); line-height: 1.35; }
   .cover .swipe { margin-top: 24px; display: flex; align-items: center; gap: 6px; font-size: 26px; font-weight: 700; color: var(--muted); }
   .cover .char { width: 340px; height: 510px; object-fit: contain; flex: none; }
@@ -116,6 +118,7 @@
     `<div class="row"><div class="fit">` +
       `<p class="area">${ICON_PIN}<span>${esc(shop.area)}</span></p>` +
       `<h1>${esc(shop.name)}</h1>` +
+      (shop.branch ? `<p class="branch">${esc(shop.branch)}</p>` : '') +
       (POST.dish ? `<p class="dish">${esc(POST.dish)}</p>` : '') +
       `<p class="swipe">スワイプして続きを見る ${ICON_ARROW}</p>` +
     `</div>${char()}</div>`);
@@ -126,7 +129,7 @@
   add('info',
     `<div class="top"><p class="pill">お店の情報</p><p class="page">2 / 3</p></div>` +
     `<div class="fit" style="display:flex;flex-direction:column;gap:24px">` +
-      `<h1>${esc(shop.name)}</h1>` +
+      `<h1>${esc([shop.name, shop.branch].filter(Boolean).join(' '))}</h1>` +
       `<div class="table">${rows.map(([k, v]) => `<div class="tr"><div class="th">${k}</div><div>${esc(v)}</div></div>`).join('')}</div>` +
       (access.length ? `<div class="h2row"><h2>おでかけチェック</h2><p class="legend">○ あり　△ 一部　✕ なし</p></div>` +
         `<div class="grid">${access.map((a) => `<div class="chk"><div class="mark${a.mark === '✕' ? ' no' : ''}">${esc(a.mark)}</div><span>${esc(a.label)}</span></div>`).join('')}</div>` : '') +
@@ -137,7 +140,7 @@
   const n = POST.nutrition || {};
   add('talk',
     `<div class="top"><p class="pill">ひとこと感想</p><p class="page">3 / 3</p></div>` +
-    `<div class="fit" style="display:flex;flex-direction:column;gap:24px;flex:1 1 auto">` +
+    `<div class="fit" style="display:flex;flex-direction:column;gap:${photos.sub ? 24 : 40}px;flex:1 1 auto;justify-content:${photos.sub ? 'flex-start' : 'center'}">` +
       (photos.sub ? photo(photos.sub, '') : '') +
       `<div class="say">${char()}<p class="bubble">${esc(POST.comment)}</p></div>` +
       (n.text ? `<div class="nutri"><p class="label">${ICON_LEAF}<span>栄養ポイント</span></p><p class="text">${esc(n.text)}</p>` +
