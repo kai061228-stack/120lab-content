@@ -6,7 +6,9 @@ name: 健康ニュースの本番投稿
 #   22:00〜翌6:00 にマージ → 翌朝 7:00（posts/フォルダ名/news-pending.json を置き、7:00 と予備の 7:30 の定時起動で出す）
 #   19:30〜20:30 にマージ → 20:30 まで待ってから
 #   それ以外 → すぐ
-# 健康ニュース以外のプルリクエストでは何もしない
+# 食べるラボ（taberu/ のブランチ。post.json の "category": "食べるラボ"）も同じ流れで投稿する（YouTube には上げない）
+#   22:00〜翌10:00 にマージ → 11:00（お昼ごはんの前。11:00 と予備の 11:30 の定時起動で出す）／19:30〜20:30 → 20:30／それ以外 → すぐ
+# 健康ニュース・食べるラボ以外のプルリクエストでは何もしない
 # 気になるニュース（post.json に "newsCategory" があるもの）は、マージしたら時間に関係なくすぐ投稿する
 #   instagram.yml を slot=news-care・news-health・news-ai（分野で決まる）・folder=フォルダ名 で起動する（Instagram・Threads。YouTube には上げない）
 #   アプリ（"app": true のもの）は、作った日の翌日0時から載る（app-feed/news.json の startDate。投稿予定表の更新が作り直す）
@@ -18,6 +20,9 @@ on:
   schedule:
     - cron: '0 22 * * *'
     - cron: '30 22 * * *'
+    # 食べるラボの11時待ち：11:00 と予備の 11:30（日本時間）
+    - cron: '0 2 * * *'
+    - cron: '30 2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -31,7 +36,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.event_name != 'pull_request' || (github.event.pull_request.merged && (startsWith(github.head_ref, 'news/') || startsWith(github.head_ref, 'claude/')))
+    if: github.event_name != 'pull_request' || (github.event.pull_request.merged && (startsWith(github.head_ref, 'news/') || startsWith(github.head_ref, 'claude/') || startsWith(github.head_ref, 'taberu/')))
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -65,7 +70,7 @@ jobs:
               echo "action=now" >> "$GITHUB_OUTPUT"
               exit 0
             fi
-            node scripts/news-ci.js timing > "$RUNNER_TEMP/timing.txt"
+            node scripts/news-ci.js timing "$folder" > "$RUNNER_TEMP/timing.txt"
             cat "$RUNNER_TEMP/timing.txt" >> "$GITHUB_OUTPUT"
             action=$(grep '^action=' "$RUNNER_TEMP/timing.txt" | cut -d= -f2)
             if [ "$action" = "pending" ]; then
@@ -73,8 +78,8 @@ jobs:
               label=$(grep '^label=' "$RUNNER_TEMP/timing.txt" | cut -d= -f2)
               printf '{\n  "postAt": "%s",\n  "pr": %s\n}\n' "$post_at" "$NUM" > "posts/$folder/news-pending.json"
               git add "posts/$folder/news-pending.json"
-              git commit -m "健康ニュース：翌朝7時に投稿する（$folder）" && git pull --rebase && git push
-              gh pr comment "$NUM" --body "⏰ 夜中のマージのため、**$label** に投稿します（posts/$folder）。"
+              git commit -m "投稿を待つ：$label に投稿する（$folder）" && git pull --rebase && git push
+              gh pr comment "$NUM" --body "⏰ 夜中・朝のマージのため、**$label** に投稿します（posts/$folder）。"
             fi
             echo "folder=$folder" >> "$GITHUB_OUTPUT"
             echo "pr=$NUM" >> "$GITHUB_OUTPUT"

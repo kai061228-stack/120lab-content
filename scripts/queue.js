@@ -61,3 +61,9 @@ const appNews = JSON.parse(fs.readFileSync(NEWS_FEED_FILE, 'utf8')).items;
 console.log(`\n■ アプリ用ニュース（app-feed/news.json・${appNews.length}件）`);
 if (!appNews.length) console.log('  なし');
 appNews.forEach((n) => console.log(`  ${n.startDate}〜${n.endDate}  ${n.category}  ${n.folder}`));
+
+// 食べるラボ：予定表には入れない。プルリクエストをマージしたときに投稿する（未投稿のものだけ出す）
+const taberu = posts.filter((p) => !p.posted && p.slot === 'taberu');
+console.log(`\n■ 食べるラボ（マージで投稿・未投稿 ${taberu.length}件）`);
+if (!taberu.length) console.log('  なし');
+taberu.forEach((p) => console.log(`  ${p.folder}`));

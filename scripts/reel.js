@@ -7,8 +7,8 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const { catKey, ORDER } = require('./queue-lib');
-// 縦長（9:16）にするときの上下の余白の色（表紙の色。栄養以外のイレギュラー発信も栄養と同じ黄色。健康ニュースは黄緑）
-const PAD = { exercise: '0xC9531A', knowledge: '0x1F4E8C', awareness: '0x1E5A40', nutrition: '0xF2B705', news: '0x96D21E', special: '0xF2B705' };
+// 縦長（9:16）にするときの上下の余白の色（表紙の色。栄養以外のイレギュラー発信も栄養と同じ黄色。健康ニュースは黄緑、食べるラボはトマト色）
+const PAD = { exercise: '0xC9531A', knowledge: '0x1F4E8C', awareness: '0x1E5A40', nutrition: '0xF2B705', news: '0x96D21E', taberu: '0xC8442B', special: '0xF2B705' };
 const FIRST = 3;      // 表紙の表示秒数
 const EACH = 6;       // 2枚目以降の表示秒数（読む時間）
 const FADE = 0.5;     // 切り替えのフェード秒数

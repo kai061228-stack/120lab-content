@@ -45,8 +45,10 @@ const { catKey, slotOf, TEMPLATE } = require('./queue-lib');
 
   // ポイントごとの画像（投稿フォルダ内、または assets/ 内のファイル名）
   const images = {};
-  for (const p of post.points || []) {
-    if (!p.image) continue;
+  // 食べるラボなどの写真（post.json の "photos": { "cover": "photo1.jpg", "sub": "photo2.jpg" }）も同じように入れる
+  const names = [...(post.points || []).map((p) => p.image), ...Object.values(post.photos || {})].filter(Boolean);
+  for (const name of names) {
+    const p = { image: name };
     const f = [path.join(postDir, p.image), path.join(ROOT, 'assets', p.image)].find((x) => fs.existsSync(x));
     if (f) images[p.image] = toDataUrl(f);
     else console.warn('画像が見つかりません: ' + p.image + '（画像なしで作ります）');
