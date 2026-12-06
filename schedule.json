@@ -955,7 +955,8 @@
       "category": "AI",
       "reason": "ストック",
       "created": "2026-12-06",
-      "expires": "2026-12-16"
+      "expires": "2026-12-16",
+      "posted": true
     }
   }
 }
