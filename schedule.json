@@ -949,6 +949,13 @@
       "created": "2026-10-30",
       "expires": "2026-11-09",
       "posted": true
+    },
+    "2026-12-06": {
+      "folder": "2026-12-06-news-sagi",
+      "category": "AI",
+      "reason": "ストック",
+      "created": "2026-12-06",
+      "expires": "2026-12-16"
     }
   }
 }
