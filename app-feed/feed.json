@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-06",
+  "from": "2026-12-07",
   "days": [
-    {
-      "date": "2026-12-06",
-      "post": {
-        "folder": "2026-12-02-teion-yakedo",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "低温やけどに\n気をつけて",
-        "subtitle": "湯たんぽ・カイロ・電気毛布",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-teion-yakedo/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-teion-yakedo/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-teion-yakedo/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-teion-yakedo/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-teion-yakedo/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-teion-yakedo/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-teion-yakedo/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "長く当て続けない",
-            "湯たんぽは出す",
-            "寝るときカイロなし",
-            "電気毛布は低めに",
-            "こたつ寝に注意"
-          ],
-          "note": "見た目より深いこともあります。\n痛みや違和感があれば、\n医療機関を受診しましょう。"
-        },
-        "sources": [
-          "消費者庁",
-          "NITE（製品評価技術基盤機構）"
-        ],
-        "sourcesText": "参考：消費者庁「高齢者のやけどに御注意ください！」（2015年）、NITE（製品評価技術基盤機構）「就寝時の“足元”暖房にご用心！」（2025年）"
-      }
-    },
     {
       "date": "2026-12-07",
       "post": {
@@ -283,6 +248,41 @@
           "土浦市"
         ],
         "sourcesText": "参考：健康長寿ネット「レジスタンス運動の効果と方法」「高齢者の転倒予防」、土浦市「足腰の筋力アップ」"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "post": {
+        "folder": "2026-12-02-shinkin-kousoku",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "心筋梗塞の\nサイン",
+        "subtitle": "冬に多い。迷わず119番",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-shinkin-kousoku/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-shinkin-kousoku/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-shinkin-kousoku/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-shinkin-kousoku/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-shinkin-kousoku/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-shinkin-kousoku/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-shinkin-kousoku/images/07.jpg"
+        ],
+        "summary": {
+          "title": "知っておきたいサイン",
+          "items": [
+            "寒い時期に多い",
+            "締めつける痛み",
+            "15分以上続く",
+            "冷や汗・吐き気",
+            "迷わず119番"
+          ],
+          "note": "高齢の方や糖尿病の方は、\nはっきりした症状が\n出ないこともあります。"
+        },
+        "sources": [
+          "国立循環器病研究センター",
+          "日本循環器学会"
+        ],
+        "sourcesText": "参考：国立循環器病研究センター「急性心筋梗塞」「冬場は心筋梗塞による心停止が増加」、日本循環器学会「心筋梗塞で命を落とさないために」"
       }
     }
   ]
