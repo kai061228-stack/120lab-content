@@ -920,6 +920,13 @@
       "created": "2026-12-03",
       "expires": "2026-12-13",
       "posted": true
+    },
+    "2026-12-06": {
+      "folder": "2026-12-05-news-balance",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-05",
+      "expires": "2026-12-15"
     }
   },
   "newsAi": {
