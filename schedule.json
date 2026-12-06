@@ -399,7 +399,8 @@
     "2026-12-07": {
       "folder": "2026-12-02-guupaa",
       "category": "運動",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2026-12-08": {
       "folder": "2026-12-02-kansou-hada",
