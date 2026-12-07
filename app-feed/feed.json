@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-07",
+  "from": "2026-12-08",
   "days": [
-    {
-      "date": "2026-12-07",
-      "post": {
-        "folder": "2026-12-02-guupaa",
-        "category": "運動",
-        "categoryKey": "exercise",
-        "title": "手指の\nグーパー体操",
-        "subtitle": "指がこわばるときに",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-guupaa/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-guupaa/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-guupaa/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-guupaa/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-guupaa/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-guupaa/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-guupaa/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "こわばりに気づく",
-            "グーパー8回",
-            "手首を回す",
-            "大きく呼吸",
-            "毎日少しずつ"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "生駒市",
-          "茨城県立健康プラザ"
-        ],
-        "sourcesText": "参考：生駒市「基本の体操」、茨城県立健康プラザ「介護予防のためのシルバーリハビリ体操」"
-      }
-    },
     {
       "date": "2026-12-08",
       "post": {
@@ -283,6 +248,41 @@
           "日本循環器学会"
         ],
         "sourcesText": "参考：国立循環器病研究センター「急性心筋梗塞」「冬場は心筋梗塞による心停止が増加」、日本循環器学会「心筋梗塞で命を落とさないために」"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "post": {
+        "folder": "2026-12-07-seikatsu-rhythm",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "年末年始の\n生活リズム",
+        "subtitle": "夜ふかし・寝正月のひと工夫",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-seikatsu-rhythm/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-seikatsu-rhythm/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-seikatsu-rhythm/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-seikatsu-rhythm/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-seikatsu-rhythm/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-seikatsu-rhythm/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-seikatsu-rhythm/images/07.jpg"
+        ],
+        "summary": {
+          "title": "リズムを保つコツ",
+          "items": [
+            "寝床に長くいない",
+            "朝の光を入れる",
+            "食事は規則正しく",
+            "日中に体を動かす",
+            "夜の光はひかえめ"
+          ],
+          "note": "眠りの悩みが続くときは、\n医療機関にご相談ください。"
+        },
+        "sources": [
+          "厚生労働省",
+          "e-ヘルスネット"
+        ],
+        "sourcesText": "参考：厚生労働省「健康づくりのための睡眠ガイド2023」高齢者版リーフレット、e-ヘルスネット「快眠と生活習慣」"
       }
     }
   ]

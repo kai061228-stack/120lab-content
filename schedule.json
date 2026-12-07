@@ -405,7 +405,8 @@
     "2026-12-08": {
       "folder": "2026-12-02-kansou-hada",
       "category": "知識",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2026-12-09": {
       "folder": "2026-12-02-nenmatsu-iryou",
