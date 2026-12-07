@@ -436,6 +436,96 @@
       "folder": "2026-12-02-shinkin-kousoku",
       "category": "知識",
       "reason": "日付指定"
+    },
+    "2026-12-15": {
+      "folder": "2026-12-07-seikatsu-rhythm",
+      "category": "啓発",
+      "reason": "ローテーション"
+    },
+    "2026-12-16": {
+      "folder": "2026-12-07-ashibumi",
+      "category": "運動",
+      "reason": "ローテーション"
+    },
+    "2026-12-17": {
+      "folder": "2026-12-07-ashi-mukumi",
+      "category": "知識",
+      "reason": "ローテーション"
+    },
+    "2026-12-18": {
+      "folder": "2026-12-07-suwarippanashi",
+      "category": "啓発",
+      "reason": "ローテーション"
+    },
+    "2026-12-19": {
+      "folder": "2026-12-07-kakato-age",
+      "category": "運動",
+      "reason": "ローテーション"
+    },
+    "2026-12-20": {
+      "folder": "2026-12-07-haien-kyukin",
+      "category": "知識",
+      "reason": "ローテーション"
+    },
+    "2026-12-21": {
+      "folder": "2026-12-07-yuki-sonae",
+      "category": "啓発",
+      "reason": "ローテーション"
+    },
+    "2026-12-22": {
+      "folder": "2026-12-07-touji-nyuyoku",
+      "category": "知識",
+      "reason": "日付指定"
+    },
+    "2026-12-23": {
+      "folder": "2026-12-07-kata-mawashi",
+      "category": "運動",
+      "reason": "啓発のストックがないため繰り上げ"
+    },
+    "2026-12-24": {
+      "folder": "2026-12-07-kikoe",
+      "category": "知識",
+      "reason": "ローテーション"
+    },
+    "2026-12-25": {
+      "folder": "2026-12-07-momo-age",
+      "category": "運動",
+      "reason": "啓発のストックがないため繰り上げ"
+    },
+    "2026-12-26": {
+      "folder": "2026-12-07-nenmatsu-enbun",
+      "category": "知識",
+      "reason": "ローテーション"
+    },
+    "2026-12-27": {
+      "folder": "2026-12-07-oshiri-age",
+      "category": "運動",
+      "reason": "啓発のストックがないため繰り上げ"
+    },
+    "2026-12-28": {
+      "folder": "2026-12-07-samusa-ketsuatsu",
+      "category": "知識",
+      "reason": "ローテーション"
+    },
+    "2026-12-29": {
+      "folder": "2026-12-07-kisei-mimamori",
+      "category": "啓発",
+      "reason": "日付指定"
+    },
+    "2026-12-30": {
+      "folder": "2026-12-07-omochi",
+      "category": "啓発",
+      "reason": "日付指定"
+    },
+    "2026-12-31": {
+      "folder": "2026-12-07-suwatte-zenshin",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2027-01-01": {
+      "folder": "2026-12-07-shinnen-mokuhyou",
+      "category": "啓発",
+      "reason": "日付指定"
     }
   },
   "evening": {
