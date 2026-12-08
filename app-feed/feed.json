@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-08",
+  "from": "2026-12-09",
   "days": [
-    {
-      "date": "2026-12-08",
-      "post": {
-        "folder": "2026-12-02-kansou-hada",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "冬の肌の\n乾燥とかゆみ",
-        "subtitle": "皮脂欠乏症を知ろう",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kansou-hada/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kansou-hada/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kansou-hada/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kansou-hada/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kansou-hada/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kansou-hada/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kansou-hada/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "冬は乾燥に注意",
-            "すね・背中を確認",
-            "お湯はぬるめ短め",
-            "泡でやさしく洗う",
-            "入浴後に保湿"
-          ],
-          "note": "かいて湿疹になったときは、\n早めに皮膚科などに\nご相談ください。"
-        },
-        "sources": [
-          "日本皮膚科学会",
-          "健康長寿ネット"
-        ],
-        "sourcesText": "参考：日本皮膚科学会「皮脂欠乏症診療の手引き2021」、健康長寿ネット「老人性乾皮症」"
-      }
-    },
     {
       "date": "2026-12-09",
       "post": {
@@ -283,6 +248,42 @@
           "e-ヘルスネット"
         ],
         "sourcesText": "参考：厚生労働省「健康づくりのための睡眠ガイド2023」高齢者版リーフレット、e-ヘルスネット「快眠と生活習慣」"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "post": {
+        "folder": "2026-12-07-ashibumi",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "寒い朝は\n室内で足ぶみ",
+        "subtitle": "いすに座ったままでもできます",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashibumi/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashibumi/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashibumi/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashibumi/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashibumi/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashibumi/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashibumi/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "少しでも動く",
+            "いすに浅く座る",
+            "腕を振り30回",
+            "2〜3回くり返す",
+            "痛みが出たら中止"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "厚生労働省",
+          "ときがわ町",
+          "富山市"
+        ],
+        "sourcesText": "参考：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、ときがわ町「イスに座りながらできる体操」、富山市「いきいき健康体操」"
       }
     }
   ]
