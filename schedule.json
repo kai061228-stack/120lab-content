@@ -1023,6 +1023,13 @@
       "extra": [
         "2026-12-06-news-hayaaruki"
       ]
+    },
+    "2026-12-09": {
+      "folder": "2026-12-08-news-vitd",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-08",
+      "expires": "2026-12-18"
     }
   },
   "newsAi": {

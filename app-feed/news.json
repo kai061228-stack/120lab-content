@@ -111,6 +111,28 @@
       "sourcesText": "参考：シャープ「シンプルスマホ8」製品情報（2026年）、ケータイ Watch（2026年11月26日）",
       "startDate": "2026-12-07",
       "endDate": "2026-12-17"
+    },
+    {
+      "folder": "2026-12-08-news-vitd",
+      "title": "ビタミンD\n多い人ほど\n長く眠る？",
+      "category": "健康",
+      "images": [
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/01.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/02.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/03.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/04.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/05.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/06.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/07.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/08.jpg"
+      ],
+      "sources": [
+        "The Journals of Gerontology",
+        "厚生労働省 eJIM"
+      ],
+      "sourcesText": "参考：The Journals of Gerontology「Association of vitamin D and B12 levels with actigraphic sleep in cognitively unimpaired middle-aged and older adults」（2026年）、厚生労働省 eJIM「ビタミンD」",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-19"
     }
   ]
 }
