@@ -1024,12 +1024,13 @@
         "2026-12-06-news-hayaaruki"
       ]
     },
-    "2026-12-09": {
+    "2026-12-08": {
       "folder": "2026-12-08-news-vitd",
       "category": "健康",
-      "reason": "ストック",
+      "reason": "投稿済み",
       "created": "2026-12-08",
-      "expires": "2026-12-18"
+      "expires": "2026-12-18",
+      "posted": true
     }
   },
   "newsAi": {
