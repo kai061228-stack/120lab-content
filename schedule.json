@@ -813,6 +813,13 @@
       "created": "2026-12-03",
       "expires": "2026-12-13",
       "posted": true
+    },
+    "2026-12-10": {
+      "folder": "2026-12-09-news-haitou",
+      "category": "医療・介護",
+      "reason": "ストック",
+      "created": "2026-12-09",
+      "expires": "2026-12-19"
     }
   },
   "newsHealth": {
