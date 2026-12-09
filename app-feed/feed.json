@@ -1,44 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-09",
+  "from": "2026-12-10",
   "days": [
-    {
-      "date": "2026-12-09",
-      "post": {
-        "folder": "2026-12-02-nenmatsu-iryou",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "年末年始の\n受診の備え",
-        "subtitle": "薬の残りと休日の相談先",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-nenmatsu-iryou/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-nenmatsu-iryou/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-nenmatsu-iryou/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-nenmatsu-iryou/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-nenmatsu-iryou/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-nenmatsu-iryou/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-nenmatsu-iryou/images/07.jpg"
-        ],
-        "summary": {
-          "title": "年末までに確かめること",
-          "items": [
-            "診療体制が違う",
-            "休みの日を確認",
-            "薬の残りを確認",
-            "迷ったら#7119",
-            "お薬手帳を準備"
-          ],
-          "note": "休日に開いている医療機関は、\nお住まいの自治体の案内で\n確かめられます。"
-        },
-        "sources": [
-          "厚生労働省",
-          "消防庁",
-          "北海道・高知県の年末年始の医療案内"
-        ],
-        "sourcesText": "参考：厚生労働省「年末年始に向けた皆さまへのお願い」「救急車の適正利用について」、消防庁「救急安心センター事業（♯7119）ってナニ？」、北海道・高知県の年末年始の医療案内"
-      }
-    },
     {
       "date": "2026-12-10",
       "post": {
@@ -284,6 +248,40 @@
           "富山市"
         ],
         "sourcesText": "参考：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、ときがわ町「イスに座りながらできる体操」、富山市「いきいき健康体操」"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "post": {
+        "folder": "2026-12-07-ashi-mukumi",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "冬の足の\nむくみ",
+        "subtitle": "同じ姿勢を続けないのがコツ",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/07.jpg"
+        ],
+        "summary": {
+          "title": "知っておきたいこと",
+          "items": [
+            "余分な水分がたまる",
+            "同じ姿勢を避ける",
+            "1時間おきに立つ",
+            "足を少し高く",
+            "息切れは受診を"
+          ],
+          "note": "むくみが続くときは、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "健康長寿ネット"
+        ],
+        "sourcesText": "参考：健康長寿ネット「浮腫」"
       }
     }
   ]
