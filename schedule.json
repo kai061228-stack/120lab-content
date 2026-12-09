@@ -819,7 +819,8 @@
       "category": "医療・介護",
       "reason": "ストック",
       "created": "2026-12-09",
-      "expires": "2026-12-19"
+      "expires": "2026-12-19",
+      "posted": true
     }
   },
   "newsHealth": {
