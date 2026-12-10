@@ -1,44 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-10",
+  "from": "2026-12-11",
   "days": [
-    {
-      "date": "2026-12-10",
-      "post": {
-        "folder": "2026-12-02-kubi-stretch",
-        "category": "運動",
-        "categoryKey": "exercise",
-        "title": "首まわりを\nほぐそう",
-        "subtitle": "座ったままできるストレッチ",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kubi-stretch/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kubi-stretch/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kubi-stretch/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kubi-stretch/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kubi-stretch/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kubi-stretch/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-kubi-stretch/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "ゆっくり動かす",
-            "横に倒して10秒",
-            "振り向いて10秒",
-            "上下は4秒ずつ",
-            "息を止めない"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "土浦市",
-          "生駒市",
-          "名古屋市"
-        ],
-        "sourcesText": "参考：土浦市「フレイル予防啓発講座」資料、生駒市「基本の体操」、名古屋市「首をほぐす運動」"
-      }
-    },
     {
       "date": "2026-12-11",
       "post": {
@@ -282,6 +246,41 @@
           "健康長寿ネット"
         ],
         "sourcesText": "参考：健康長寿ネット「浮腫」"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "post": {
+        "folder": "2026-12-07-suwarippanashi",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "寒い日の\n家の過ごし方",
+        "subtitle": "座りっぱなしを防ぐ工夫",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "座りすぎに注意",
+            "30分ごとに立つ",
+            "家事で体を動かす",
+            "少しでも動かす",
+            "外出もよい機会"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "厚生労働省",
+          "e-ヘルスネット"
+        ],
+        "sourcesText": "参考：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、e-ヘルスネット「身体活動・運動ガイド2023 推奨シート（高齢者版・成人版）」"
       }
     }
   ]
