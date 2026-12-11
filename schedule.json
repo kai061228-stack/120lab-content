@@ -429,7 +429,8 @@
     "2026-12-12": {
       "folder": "2026-12-02-outbutsu",
       "category": "啓発",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2026-12-13": {
       "folder": "2026-12-02-yoko-ashiage",

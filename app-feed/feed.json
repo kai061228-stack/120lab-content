@@ -1,42 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-11",
+  "from": "2026-12-12",
   "days": [
-    {
-      "date": "2026-12-11",
-      "post": {
-        "folder": "2026-12-02-norovirus",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "冬に多い\nノロウイルス",
-        "subtitle": "高齢の方は脱水に注意",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-norovirus/images/07.jpg"
-        ],
-        "summary": {
-          "title": "知っておきたいこと",
-          "items": [
-            "冬に流行",
-            "吐き気・下痢",
-            "水分と栄養を",
-            "下痢止めは控える",
-            "治っても手洗い"
-          ],
-          "note": "水分がとれないときや\n脱水がひどいときは、\n医療機関にご相談ください。"
-        },
-        "sources": [
-          "厚生労働省"
-        ],
-        "sourcesText": "参考：厚生労働省「ノロウイルスに関するQ&A」（2021年改定）"
-      }
-    },
     {
       "date": "2026-12-12",
       "post": {
@@ -281,6 +247,41 @@
           "e-ヘルスネット"
         ],
         "sourcesText": "参考：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、e-ヘルスネット「身体活動・運動ガイド2023 推奨シート（高齢者版・成人版）」"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "post": {
+        "folder": "2026-12-07-kakato-age",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "かかと上げで\nふくらはぎ",
+        "subtitle": "いすの背につかまって行う",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kakato-age/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kakato-age/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kakato-age/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kakato-age/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kakato-age/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kakato-age/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kakato-age/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "ふくらはぎを使う",
+            "いすの背に手を",
+            "ゆっくり下ろす",
+            "上げすぎない",
+            "10〜20回から"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "日本整形外科学会 ロコモONLINE",
+          "健康長寿ネット"
+        ],
+        "sourcesText": "参考：日本整形外科学会 ロコモONLINE「ロコトレ」、健康長寿ネット「レジスタンス運動の効果と方法」"
       }
     }
   ]
