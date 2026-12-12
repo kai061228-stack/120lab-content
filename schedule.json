@@ -1043,6 +1043,13 @@
       "created": "2026-12-08",
       "expires": "2026-12-18",
       "posted": true
+    },
+    "2026-12-12": {
+      "folder": "2026-12-12-news-ashi",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-12",
+      "expires": "2026-12-22"
     }
   },
   "newsAi": {

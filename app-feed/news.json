@@ -155,6 +155,28 @@
       "sourcesText": "参考：厚生労働省「第140回社会保障審議会介護保険部会 資料1」（2026年）、NHK・共同通信（2026年12月9日）",
       "startDate": "2026-12-10",
       "endDate": "2026-12-20"
+    },
+    {
+      "folder": "2026-12-12-news-ashi",
+      "title": "足の感覚の\n衰えと寿命に\n関係？",
+      "category": "健康",
+      "images": [
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/47e92d864b68661d0f5fd270cef741025ba6ee31/posts/2026-12-12-news-ashi/images/01.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/47e92d864b68661d0f5fd270cef741025ba6ee31/posts/2026-12-12-news-ashi/images/02.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/47e92d864b68661d0f5fd270cef741025ba6ee31/posts/2026-12-12-news-ashi/images/03.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/47e92d864b68661d0f5fd270cef741025ba6ee31/posts/2026-12-12-news-ashi/images/04.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/47e92d864b68661d0f5fd270cef741025ba6ee31/posts/2026-12-12-news-ashi/images/05.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/47e92d864b68661d0f5fd270cef741025ba6ee31/posts/2026-12-12-news-ashi/images/06.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/47e92d864b68661d0f5fd270cef741025ba6ee31/posts/2026-12-12-news-ashi/images/07.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/47e92d864b68661d0f5fd270cef741025ba6ee31/posts/2026-12-12-news-ashi/images/08.jpg"
+      ],
+      "sources": [
+        "Neurology",
+        "米国神経学会（AAN）の発表"
+      ],
+      "sourcesText": "参考：Neurology「Peripheral Nerve Function and Mortality Risk in Older Adults」（2026年）、米国神経学会（AAN）の発表（2026年）",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-23"
     }
   ]
 }
