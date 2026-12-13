@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-13",
+  "from": "2026-12-14",
   "days": [
-    {
-      "date": "2026-12-13",
-      "post": {
-        "folder": "2026-12-02-yoko-ashiage",
-        "category": "運動",
-        "categoryKey": "exercise",
-        "title": "横に足上げで\nお尻を鍛える",
-        "subtitle": "いすの背につかまって行う",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/1f94eccaa6d95f9ba0c01f1a6c45ef8b47cefcf0/posts/2026-12-02-yoko-ashiage/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "足の筋力が大切",
-            "お尻の横を使う",
-            "つかまって立つ",
-            "横に上げて5秒",
-            "左右10回ずつ"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "健康長寿ネット",
-          "土浦市"
-        ],
-        "sourcesText": "参考：健康長寿ネット「レジスタンス運動の効果と方法」「高齢者の転倒予防」、土浦市「足腰の筋力アップ」"
-      }
-    },
     {
       "date": "2026-12-14",
       "post": {
@@ -280,6 +245,42 @@
           "厚生労働省"
         ],
         "sourcesText": "参考：厚生労働省「高齢者の肺炎球菌ワクチン」"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "post": {
+        "folder": "2026-12-07-yuki-sonae",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "雪の日の\n備え",
+        "subtitle": "買い置きして、無理に出かけない",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/07.jpg"
+        ],
+        "summary": {
+          "title": "雪の予報が出たら",
+          "items": [
+            "予報を早めに確認",
+            "無理に出かけない",
+            "食料と水を用意",
+            "停電に備える",
+            "雪かきは複数人で"
+          ],
+          "note": "通院や薬のことは、\n早めに相談しておきましょう。"
+        },
+        "sources": [
+          "内閣府",
+          "島根県",
+          "札幌市"
+        ],
+        "sourcesText": "参考：内閣府「降積雪期における防災態勢の強化等について」（2025年12月）、島根県「大雪に備えて」、札幌市「雪害への備え、冬の防災」"
       }
     }
   ]
