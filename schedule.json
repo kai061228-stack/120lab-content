@@ -824,6 +824,13 @@
       "created": "2026-12-09",
       "expires": "2026-12-19",
       "posted": true
+    },
+    "2026-12-14": {
+      "folder": "2026-12-13-news-shogu",
+      "category": "医療・介護",
+      "reason": "ストック",
+      "created": "2026-12-13",
+      "expires": "2026-12-23"
     }
   },
   "newsHealth": {
