@@ -1061,12 +1061,13 @@
       "expires": "2026-12-22",
       "posted": true
     },
-    "2026-12-14": {
+    "2026-12-13": {
       "folder": "2026-12-13-news-eiyou",
       "category": "健康",
-      "reason": "ストック",
+      "reason": "投稿済み",
       "created": "2026-12-13",
-      "expires": "2026-12-23"
+      "expires": "2026-12-23",
+      "posted": true
     }
   },
   "newsAi": {
