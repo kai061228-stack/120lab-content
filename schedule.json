@@ -447,7 +447,8 @@
     "2026-12-15": {
       "folder": "2026-12-07-seikatsu-rhythm",
       "category": "啓発",
-      "reason": "ローテーション"
+      "reason": "ローテーション",
+      "posted": true
     },
     "2026-12-16": {
       "folder": "2026-12-07-ashibumi",
