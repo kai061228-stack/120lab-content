@@ -1070,6 +1070,13 @@
       "created": "2026-12-13",
       "expires": "2026-12-23",
       "posted": true
+    },
+    "2026-12-15": {
+      "folder": "2026-12-15-news-rhythm",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-15",
+      "expires": "2026-12-25"
     }
   },
   "newsAi": {
