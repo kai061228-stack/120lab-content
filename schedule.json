@@ -459,7 +459,8 @@
     "2026-12-17": {
       "folder": "2026-12-07-ashi-mukumi",
       "category": "知識",
-      "reason": "ローテーション"
+      "reason": "ローテーション",
+      "posted": true
     },
     "2026-12-18": {
       "folder": "2026-12-07-suwarippanashi",
