@@ -1079,6 +1079,13 @@
       "created": "2026-12-15",
       "expires": "2026-12-25",
       "posted": true
+    },
+    "2026-12-16": {
+      "folder": "2026-12-16-news-ryouri",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-16",
+      "expires": "2026-12-26"
     }
   },
   "newsAi": {
