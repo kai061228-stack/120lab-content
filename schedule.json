@@ -1085,7 +1085,8 @@
       "category": "健康",
       "reason": "ストック",
       "created": "2026-12-16",
-      "expires": "2026-12-26"
+      "expires": "2026-12-26",
+      "posted": true
     }
   },
   "newsAi": {
