@@ -1,42 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-17",
+  "from": "2026-12-18",
   "days": [
-    {
-      "date": "2026-12-17",
-      "post": {
-        "folder": "2026-12-07-ashi-mukumi",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "冬の足の\nむくみ",
-        "subtitle": "同じ姿勢を続けないのがコツ",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-ashi-mukumi/images/07.jpg"
-        ],
-        "summary": {
-          "title": "知っておきたいこと",
-          "items": [
-            "余分な水分がたまる",
-            "同じ姿勢を避ける",
-            "1時間おきに立つ",
-            "足を少し高く",
-            "息切れは受診を"
-          ],
-          "note": "むくみが続くときは、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "健康長寿ネット"
-        ],
-        "sourcesText": "参考：健康長寿ネット「浮腫」"
-      }
-    },
     {
       "date": "2026-12-18",
       "post": {
@@ -281,6 +247,41 @@
           "滋賀県"
         ],
         "sourcesText": "参考：健康長寿ネット「難聴」、滋賀県「高齢者の聞こえについて」"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "post": {
+        "folder": "2026-12-07-momo-age",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "座って\n太もも上げ",
+        "subtitle": "いすでできる足の筋力づくり",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "足の筋力を保つ",
+            "背中を離して座る",
+            "ももを上げる",
+            "左右交互に10回",
+            "息を止めない"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "健康長寿ネット",
+          "ときがわ町"
+        ],
+        "sourcesText": "参考：健康長寿ネット「レジスタンス運動の効果と方法」、ときがわ町「イスに座りながらできる体操」"
       }
     }
   ]
