@@ -1088,6 +1088,13 @@
       "created": "2026-12-16",
       "expires": "2026-12-26",
       "posted": true
+    },
+    "2026-12-17": {
+      "folder": "2026-12-17-news-ofuro",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-17",
+      "expires": "2026-12-27"
     }
   },
   "newsAi": {
