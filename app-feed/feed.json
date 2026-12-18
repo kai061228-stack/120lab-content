@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-18",
+  "from": "2026-12-19",
   "days": [
-    {
-      "date": "2026-12-18",
-      "post": {
-        "folder": "2026-12-07-suwarippanashi",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "寒い日の\n家の過ごし方",
-        "subtitle": "座りっぱなしを防ぐ工夫",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwarippanashi/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "座りすぎに注意",
-            "30分ごとに立つ",
-            "家事で体を動かす",
-            "少しでも動かす",
-            "外出もよい機会"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "厚生労働省",
-          "e-ヘルスネット"
-        ],
-        "sourcesText": "参考：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、e-ヘルスネット「身体活動・運動ガイド2023 推奨シート（高齢者版・成人版）」"
-      }
-    },
     {
       "date": "2026-12-19",
       "post": {
@@ -282,6 +247,41 @@
           "ときがわ町"
         ],
         "sourcesText": "参考：健康長寿ネット「レジスタンス運動の効果と方法」、ときがわ町「イスに座りながらできる体操」"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "post": {
+        "folder": "2026-12-07-nenmatsu-enbun",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "年末年始の\n食事と塩分",
+        "subtitle": "ごちそうが続く日のひと工夫",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今日からできること",
+          "items": [
+            "食塩は多くなりがち",
+            "めんの汁は残す",
+            "かけずにつける",
+            "漬物・汁物は少量",
+            "野菜や果物も"
+          ],
+          "note": "食事の制限がある方は、\n主治医の指示を優先してください。"
+        },
+        "sources": [
+          "厚生労働省 e-ヘルスネット",
+          "厚生労働省"
+        ],
+        "sourcesText": "参考：厚生労働省 e-ヘルスネット「ナトリウム」「高血圧」、厚生労働省「日本人の食事摂取基準（2025年版）」"
       }
     }
   ]
