@@ -838,6 +838,13 @@
       "created": "2026-12-13",
       "expires": "2026-12-23",
       "posted": true
+    },
+    "2026-12-19": {
+      "folder": "2026-12-18-news-bukka",
+      "category": "医療・介護",
+      "reason": "ストック",
+      "created": "2026-12-18",
+      "expires": "2026-12-28"
     }
   },
   "newsHealth": {
