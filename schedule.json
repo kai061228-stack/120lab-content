@@ -477,7 +477,8 @@
     "2026-12-20": {
       "folder": "2026-12-07-haien-kyukin",
       "category": "知識",
-      "reason": "ローテーション"
+      "reason": "ローテーション",
+      "posted": true
     },
     "2026-12-21": {
       "folder": "2026-12-07-yuki-sonae",
