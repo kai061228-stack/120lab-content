@@ -1,30 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-19",
+  "from": "2026-12-20",
   "items": [
-    {
-      "folder": "2026-12-08-news-vitd",
-      "title": "ビタミンD\n多い人ほど\n長く眠る？",
-      "category": "健康",
-      "images": [
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/01.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/02.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/03.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/04.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/05.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/06.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/07.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8d53f20472680db21c078726a14657b528acb2d3/posts/2026-12-08-news-vitd/images/08.jpg"
-      ],
-      "sources": [
-        "The Journals of Gerontology",
-        "厚生労働省 eJIM"
-      ],
-      "sourcesText": "参考：The Journals of Gerontology「Association of vitamin D and B12 levels with actigraphic sleep in cognitively unimpaired middle-aged and older adults」（2026年）、厚生労働省 eJIM「ビタミンD」",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-19"
-    },
     {
       "folder": "2026-12-09-news-haitou",
       "title": "介護保険に\n株の配当も\n反映へ？",
