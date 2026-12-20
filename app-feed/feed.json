@@ -1,42 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-20",
+  "from": "2026-12-21",
   "days": [
-    {
-      "date": "2026-12-20",
-      "post": {
-        "folder": "2026-12-07-haien-kyukin",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "肺炎球菌\nワクチン",
-        "subtitle": "65歳の方の定期接種を知ろう",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-haien-kyukin/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-haien-kyukin/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-haien-kyukin/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-haien-kyukin/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-haien-kyukin/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-haien-kyukin/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-haien-kyukin/images/07.jpg"
-        ],
-        "summary": {
-          "title": "知っておきたいこと",
-          "items": [
-            "肺炎球菌は細菌",
-            "65歳は定期接種",
-            "60〜64歳の一部",
-            "20価に変更",
-            "市区町村に確認"
-          ],
-          "note": "接種については、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "厚生労働省"
-        ],
-        "sourcesText": "参考：厚生労働省「高齢者の肺炎球菌ワクチン」"
-      }
-    },
     {
       "date": "2026-12-21",
       "post": {
@@ -281,6 +247,42 @@
           "健康長寿ネット"
         ],
         "sourcesText": "参考：健康長寿ネット「レジスタンス運動の効果と方法」"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "post": {
+        "folder": "2026-12-07-samusa-ketsuatsu",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "冬は血圧が\n上がりやすい",
+        "subtitle": "寒さと血圧の関係を知ろう",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/07.jpg"
+        ],
+        "summary": {
+          "title": "知っておきたいこと",
+          "items": [
+            "冬は血圧が高め",
+            "朝は上がりやすい",
+            "低い室温に注意",
+            "高齢の方は特に",
+            "朝の血圧を測る"
+          ],
+          "note": "血圧が高い日が続くときは、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "日本高血圧学会",
+          "国立循環器病研究センター",
+          "厚生労働省 e-健康づくりネット"
+        ],
+        "sourcesText": "参考：日本高血圧学会「冬こそ血圧朝活！」（2025年）、国立循環器病研究センター「高血圧」、厚生労働省 e-健康づくりネット「室温と高血圧、睡眠の関係」"
       }
     }
   ]
