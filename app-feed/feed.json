@@ -1,44 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-21",
+  "from": "2026-12-22",
   "days": [
-    {
-      "date": "2026-12-21",
-      "post": {
-        "folder": "2026-12-07-yuki-sonae",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "雪の日の\n備え",
-        "subtitle": "買い置きして、無理に出かけない",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-yuki-sonae/images/07.jpg"
-        ],
-        "summary": {
-          "title": "雪の予報が出たら",
-          "items": [
-            "予報を早めに確認",
-            "無理に出かけない",
-            "食料と水を用意",
-            "停電に備える",
-            "雪かきは複数人で"
-          ],
-          "note": "通院や薬のことは、\n早めに相談しておきましょう。"
-        },
-        "sources": [
-          "内閣府",
-          "島根県",
-          "札幌市"
-        ],
-        "sourcesText": "参考：内閣府「降積雪期における防災態勢の強化等について」（2025年12月）、島根県「大雪に備えて」、札幌市「雪害への備え、冬の防災」"
-      }
-    },
     {
       "date": "2026-12-22",
       "post": {
@@ -283,6 +247,42 @@
           "厚生労働省 e-健康づくりネット"
         ],
         "sourcesText": "参考：日本高血圧学会「冬こそ血圧朝活！」（2025年）、国立循環器病研究センター「高血圧」、厚生労働省 e-健康づくりネット「室温と高血圧、睡眠の関係」"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "post": {
+        "folder": "2026-12-07-kisei-mimamori",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "帰省で\n見守りチェック",
+        "subtitle": "家族が気づける小さな変化",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/07.jpg"
+        ],
+        "summary": {
+          "title": "帰省で見ておきたいこと",
+          "items": [
+            "体重の変化",
+            "外出の回数",
+            "食事のむせ",
+            "古い製品の確認",
+            "困ったら相談"
+          ],
+          "note": "気づいたことは責めずに、\nやさしく聞いてみましょう。"
+        },
+        "sources": [
+          "健康長寿ネット",
+          "製品評価技術基盤機構（NITE）",
+          "国民生活センター"
+        ],
+        "sourcesText": "参考：健康長寿ネット「基本チェックリストとは」、製品評価技術基盤機構（NITE）「みんなで考えよう！高齢者の事故」（2024年）、国民生活センター「高齢者の消費者被害」"
       }
     }
   ]
