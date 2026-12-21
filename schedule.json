@@ -489,7 +489,8 @@
     "2026-12-22": {
       "folder": "2026-12-07-touji-nyuyoku",
       "category": "知識",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2026-12-23": {
       "folder": "2026-12-07-kata-mawashi",
