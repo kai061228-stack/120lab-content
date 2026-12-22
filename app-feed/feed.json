@@ -1,44 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-22",
+  "from": "2026-12-23",
   "days": [
-    {
-      "date": "2026-12-22",
-      "post": {
-        "folder": "2026-12-07-touji-nyuyoku",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "冬至の夜の\n入浴のコツ",
-        "subtitle": "お湯の温度・時間・水分",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-touji-nyuyoku/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-touji-nyuyoku/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-touji-nyuyoku/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-touji-nyuyoku/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-touji-nyuyoku/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-touji-nyuyoku/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-touji-nyuyoku/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今夜のお風呂で",
-          "items": [
-            "お湯は41℃以下",
-            "つかるのは10分",
-            "かけ湯で慣らす",
-            "前後に水分を",
-            "家族も声かけを"
-          ],
-          "note": "体調がすぐれない日は、\n入浴をひかえましょう。"
-        },
-        "sources": [
-          "政府広報オンライン",
-          "横浜市",
-          "環境省"
-        ],
-        "sourcesText": "参考：政府広報オンライン「冬の入浴中の事故に要注意！」、横浜市「ヒートショック」、環境省「健康のため水を飲もう」推進運動"
-      }
-    },
     {
       "date": "2026-12-23",
       "post": {
@@ -283,6 +247,41 @@
           "国民生活センター"
         ],
         "sourcesText": "参考：健康長寿ネット「基本チェックリストとは」、製品評価技術基盤機構（NITE）「みんなで考えよう！高齢者の事故」（2024年）、国民生活センター「高齢者の消費者被害」"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "post": {
+        "folder": "2026-12-07-omochi",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "お餅を\n安全に食べる",
+        "subtitle": "のどに詰まらせない工夫",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-omochi/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-omochi/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-omochi/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-omochi/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-omochi/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-omochi/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-omochi/images/07.jpg"
+        ],
+        "summary": {
+          "title": "お餅を食べる前に",
+          "items": [
+            "1月に事故が多い",
+            "小さく切る",
+            "先にのどを潤す",
+            "ゆっくりかむ",
+            "家族で見守る"
+          ],
+          "note": "声が出ない、せきができない\nときは、すぐ119番を。"
+        },
+        "sources": [
+          "政府広報オンライン",
+          "東京消防庁"
+        ],
+        "sourcesText": "参考：政府広報オンライン「餅による窒息に要注意！」、東京消防庁「餅などによる窒息事故に注意！」"
       }
     }
   ]
