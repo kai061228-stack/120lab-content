@@ -111,6 +111,29 @@
       "sourcesText": "参考：日本赤十字社「寒い季節は、「ヒートショック」に要注意！知っておきたい予防と手当」（2026年）、日本老年医学会雑誌「高年齢者における入浴時の傾眠と転倒の実態」（2026年）",
       "startDate": "2026-12-18",
       "endDate": "2026-12-28"
+    },
+    {
+      "folder": "2026-12-22-news-nagara",
+      "title": "考えながら\n動くと\n不安定に？",
+      "category": "健康",
+      "images": [
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/01.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/02.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/03.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/04.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/05.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/06.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/07.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/08.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/641fe96f5e771ce76f4fa8c4668a0fd710dd7201/posts/2026-12-22-news-nagara/images/09.jpg"
+      ],
+      "sources": [
+        "Journal of Cachexia, Sarcopenia and Muscle",
+        "オハイオ大学"
+      ],
+      "sourcesText": "参考：Journal of Cachexia, Sarcopenia and Muscle「Dual-Tasking Exacerbates Force and Neural Control Unsteadiness in Older Adults With Sarcopenia」（2026年）、オハイオ大学（2026年）",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-02"
     }
   ]
 }
