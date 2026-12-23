@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-23",
+  "from": "2026-12-24",
   "days": [
-    {
-      "date": "2026-12-23",
-      "post": {
-        "folder": "2026-12-07-kata-mawashi",
-        "category": "運動",
-        "categoryKey": "exercise",
-        "title": "肩を回して\nほぐそう",
-        "subtitle": "座ってできる肩まわりの体操",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kata-mawashi/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kata-mawashi/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kata-mawashi/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kata-mawashi/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kata-mawashi/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kata-mawashi/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kata-mawashi/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "ひじで円をかく",
-            "前と後ろに回す",
-            "肩を上げて脱力",
-            "胸を大きく開く",
-            "5〜10回から"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "富山市",
-          "ときがわ町"
-        ],
-        "sourcesText": "参考：富山市「いきいき健康体操」「いきいきストレッチ」、ときがわ町「イスに座りながらできる体操」"
-      }
-    },
     {
       "date": "2026-12-24",
       "post": {
@@ -280,6 +245,41 @@
           "東京消防庁"
         ],
         "sourcesText": "参考：政府広報オンライン「餅による窒息に要注意！」、東京消防庁「餅などによる窒息事故に注意！」"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "post": {
+        "folder": "2026-12-07-suwatte-zenshin",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "座ったまま\n全身体操",
+        "subtitle": "寝正月でも1日10分から",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwatte-zenshin/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwatte-zenshin/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwatte-zenshin/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwatte-zenshin/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwatte-zenshin/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwatte-zenshin/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-suwatte-zenshin/images/07.jpg"
+        ],
+        "summary": {
+          "title": "座ってできる5つの動き",
+          "items": [
+            "肩を回す",
+            "腕を振って足ぶみ",
+            "ひざを伸ばす",
+            "つま先とかかと",
+            "体をねじる"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "ときがわ町",
+          "厚生労働省"
+        ],
+        "sourcesText": "参考：ときがわ町「イスに座りながらできる体操」、厚生労働省「健康づくりのための身体活動・運動ガイド2023」"
       }
     }
   ]
