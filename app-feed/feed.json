@@ -41,36 +41,37 @@
     {
       "date": "2026-12-24",
       "post": {
-        "folder": "2026-12-07-kikoe",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "聞こえの\n変化に気づく",
-        "subtitle": "年齢による難聴のサイン",
+        "folder": "2026-12-07-kisei-mimamori",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "帰省で\n見守りチェック",
+        "subtitle": "家族が気づける小さな変化",
         "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/07.jpg"
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/07.jpg"
         ],
         "summary": {
-          "title": "知っておきたいこと",
+          "title": "帰省で見ておきたいこと",
           "items": [
-            "高い音から変化",
-            "聞き違いが増える",
-            "聞き返しが多い",
-            "家族が気づくことも",
-            "早めに耳鼻科へ"
+            "体重の変化",
+            "外出の回数",
+            "食事のむせ",
+            "古い製品の確認",
+            "困ったら相談"
           ],
-          "note": "聞こえが気になるときは、\n耳鼻科にご相談ください。"
+          "note": "気づいたことは責めずに、\nやさしく聞いてみましょう。"
         },
         "sources": [
           "健康長寿ネット",
-          "滋賀県"
+          "製品評価技術基盤機構（NITE）",
+          "国民生活センター"
         ],
-        "sourcesText": "参考：健康長寿ネット「難聴」、滋賀県「高齢者の聞こえについて」"
+        "sourcesText": "参考：健康長寿ネット「基本チェックリストとは」、製品評価技術基盤機構（NITE）「みんなで考えよう！高齢者の事故」（2024年）、国民生活センター「高齢者の消費者被害」"
       }
     },
     {
@@ -111,40 +112,44 @@
     {
       "date": "2026-12-26",
       "post": {
-        "folder": "2026-12-07-nenmatsu-enbun",
+        "folder": "2026-12-07-kikoe",
         "category": "知識",
         "categoryKey": "knowledge",
-        "title": "年末年始の\n食事と塩分",
-        "subtitle": "ごちそうが続く日のひと工夫",
+        "title": "聞こえの\n変化に気づく",
+        "subtitle": "年齢による難聴のサイン",
         "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/07.jpg"
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/07.jpg"
         ],
         "summary": {
-          "title": "今日からできること",
+          "title": "知っておきたいこと",
           "items": [
-            "食塩は多くなりがち",
-            "めんの汁は残す",
-            "かけずにつける",
-            "漬物・汁物は少量",
-            "野菜や果物も"
+            "高い音から変化",
+            "聞き違いが増える",
+            "聞き返しが多い",
+            "家族が気づくことも",
+            "早めに耳鼻科へ"
           ],
-          "note": "食事の制限がある方は、\n主治医の指示を優先してください。"
+          "note": "聞こえが気になるときは、\n耳鼻科にご相談ください。"
         },
         "sources": [
-          "厚生労働省 e-ヘルスネット",
-          "厚生労働省"
+          "健康長寿ネット",
+          "滋賀県"
         ],
-        "sourcesText": "参考：厚生労働省 e-ヘルスネット「ナトリウム」「高血圧」、厚生労働省「日本人の食事摂取基準（2025年版）」"
+        "sourcesText": "参考：健康長寿ネット「難聴」、滋賀県「高齢者の聞こえについて」"
       }
     },
     {
       "date": "2026-12-27",
+      "post": null
+    },
+    {
+      "date": "2026-12-28",
       "post": {
         "folder": "2026-12-07-oshiri-age",
         "category": "運動",
@@ -178,75 +183,38 @@
       }
     },
     {
-      "date": "2026-12-28",
-      "post": {
-        "folder": "2026-12-07-samusa-ketsuatsu",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "冬は血圧が\n上がりやすい",
-        "subtitle": "寒さと血圧の関係を知ろう",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/07.jpg"
-        ],
-        "summary": {
-          "title": "知っておきたいこと",
-          "items": [
-            "冬は血圧が高め",
-            "朝は上がりやすい",
-            "低い室温に注意",
-            "高齢の方は特に",
-            "朝の血圧を測る"
-          ],
-          "note": "血圧が高い日が続くときは、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "日本高血圧学会",
-          "国立循環器病研究センター",
-          "厚生労働省 e-健康づくりネット"
-        ],
-        "sourcesText": "参考：日本高血圧学会「冬こそ血圧朝活！」（2025年）、国立循環器病研究センター「高血圧」、厚生労働省 e-健康づくりネット「室温と高血圧、睡眠の関係」"
-      }
-    },
-    {
       "date": "2026-12-29",
       "post": {
-        "folder": "2026-12-07-kisei-mimamori",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "帰省で\n見守りチェック",
-        "subtitle": "家族が気づける小さな変化",
+        "folder": "2026-12-07-nenmatsu-enbun",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "年末年始の\n食事と塩分",
+        "subtitle": "ごちそうが続く日のひと工夫",
         "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/07.jpg"
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-nenmatsu-enbun/images/07.jpg"
         ],
         "summary": {
-          "title": "帰省で見ておきたいこと",
+          "title": "今日からできること",
           "items": [
-            "体重の変化",
-            "外出の回数",
-            "食事のむせ",
-            "古い製品の確認",
-            "困ったら相談"
+            "食塩は多くなりがち",
+            "めんの汁は残す",
+            "かけずにつける",
+            "漬物・汁物は少量",
+            "野菜や果物も"
           ],
-          "note": "気づいたことは責めずに、\nやさしく聞いてみましょう。"
+          "note": "食事の制限がある方は、\n主治医の指示を優先してください。"
         },
         "sources": [
-          "健康長寿ネット",
-          "製品評価技術基盤機構（NITE）",
-          "国民生活センター"
+          "厚生労働省 e-ヘルスネット",
+          "厚生労働省"
         ],
-        "sourcesText": "参考：健康長寿ネット「基本チェックリストとは」、製品評価技術基盤機構（NITE）「みんなで考えよう！高齢者の事故」（2024年）、国民生活センター「高齢者の消費者被害」"
+        "sourcesText": "参考：厚生労働省 e-ヘルスネット「ナトリウム」「高血圧」、厚生労働省「日本人の食事摂取基準（2025年版）」"
       }
     },
     {

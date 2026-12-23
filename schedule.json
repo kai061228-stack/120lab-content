@@ -499,9 +499,9 @@
       "posted": true
     },
     "2026-12-24": {
-      "folder": "2026-12-07-kikoe",
-      "category": "知識",
-      "reason": "ローテーション"
+      "folder": "2026-12-07-kisei-mimamori",
+      "category": "啓発",
+      "reason": "日付指定"
     },
     "2026-12-25": {
       "folder": "2026-12-07-momo-age",
@@ -509,23 +509,18 @@
       "reason": "啓発のストックがないため繰り上げ"
     },
     "2026-12-26": {
-      "folder": "2026-12-07-nenmatsu-enbun",
+      "folder": "2026-12-07-kikoe",
       "category": "知識",
-      "reason": "ローテーション"
-    },
-    "2026-12-27": {
-      "folder": "2026-12-07-oshiri-age",
-      "category": "運動",
-      "reason": "啓発のストックがないため繰り上げ"
+      "reason": "日付指定"
     },
     "2026-12-28": {
-      "folder": "2026-12-07-samusa-ketsuatsu",
-      "category": "知識",
-      "reason": "ローテーション"
+      "folder": "2026-12-07-oshiri-age",
+      "category": "運動",
+      "reason": "日付指定"
     },
     "2026-12-29": {
-      "folder": "2026-12-07-kisei-mimamori",
-      "category": "啓発",
+      "folder": "2026-12-07-nenmatsu-enbun",
+      "category": "知識",
       "reason": "日付指定"
     },
     "2026-12-30": {
@@ -539,6 +534,11 @@
       "reason": "日付指定"
     },
     "2027-01-01": {
+      "folder": "2026-12-07-samusa-ketsuatsu",
+      "category": "知識",
+      "reason": "日付指定"
+    },
+    "2027-01-02": {
       "folder": "2026-12-07-shinnen-mokuhyou",
       "category": "啓発",
       "reason": "日付指定"
