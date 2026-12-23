@@ -146,7 +146,37 @@
     },
     {
       "date": "2026-12-27",
-      "post": null
+      "post": {
+        "folder": "2026-12-23-nenmatsu-osake",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "年末年始の\nお酒は控えめに",
+        "subtitle": "楽しく飲むための5つの工夫",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-23-nenmatsu-osake/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-23-nenmatsu-osake/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-23-nenmatsu-osake/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-23-nenmatsu-osake/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-23-nenmatsu-osake/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-23-nenmatsu-osake/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/main/posts/2026-12-23-nenmatsu-osake/images/07.jpg"
+        ],
+        "summary": {
+          "title": "お酒を楽しむ前に",
+          "items": [
+            "酔いやすさを知る",
+            "お酒の量を数える",
+            "量を先に決める",
+            "食事と水を一緒に",
+            "飲んだら入浴しない"
+          ],
+          "note": "持病や服薬のある方は、\n主治医にご相談ください。"
+        },
+        "sources": [
+          "厚生労働省"
+        ],
+        "sourcesText": "参考：厚生労働省「健康に配慮した飲酒に関するガイドライン」（2024年）"
+      }
     },
     {
       "date": "2026-12-28",
