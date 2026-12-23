@@ -4,7 +4,7 @@
 //   node scripts/news-ci.js comment フォルダ名               → プレビューのコメント（Markdown）
 //   node scripts/news-ci.js timing [フォルダ名]               → 今（日本時間）投稿してよいか（now / wait 秒数 / pending 投稿する時刻）
 //   node scripts/news-ci.js title フォルダ名                  → プルリクエストのタイトル
-// 食べるラボ（"category": "食べるラボ"）も同じ流れ（プレビュー → マージで投稿）で扱う。YouTube には上げない
+// 食べるラボ（"category": "食べるラボ"）と写真投稿（"category": "写真"）も同じ流れ（プレビュー → マージで投稿）で扱う。YouTube には上げない
 //   node scripts/news-ci.js pending                          → 翌朝7時待ちで、投稿する時刻になったフォルダ名
 //   node scripts/news-ci.js links フォルダ名                  → 投稿のリンク（Markdown）
 //   node scripts/news-ci.js stock フォルダ名                  → ストック式のニュース（"newsCategory" あり）なら、マージしたときのコメント（Markdown）。ちがえば何も出さない
@@ -19,19 +19,20 @@ const { buildTitle } = require('./youtube');
 
 const PENDING = 'news-pending.json';
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-// プレビューして、マージで投稿するもの：健康ニュース（news）と食べるラボ（taberu）
+// プレビューして、マージで投稿するもの：健康ニュース（news）・食べるラボ（taberu）・写真投稿（photo）
 const kindOf = (folder) => {
   const f = path.join(POSTS, folder, 'post.json');
   if (!folder || !fs.existsSync(f)) return null;
   const k = catKey(read(f).category);
-  return k === 'news' || k === 'taberu' ? k : null;
+  return k === 'news' || k === 'taberu' || k === 'photo' ? k : null;
 };
 const isNews = (folder) => Boolean(kindOf(folder));
-const KIND_LABEL = { news: '健康ニュース', taberu: '食べるラボ' };
+const KIND_LABEL = { news: '健康ニュース', taberu: '食べるラボ', photo: '写真投稿' };
 // プルリクエストのタイトル
 function title(folder) {
   const post = read(path.join(POSTS, folder, 'post.json'));
   if (kindOf(folder) === 'taberu') return `食べるラボ：${[post.shop && post.shop.name, post.shop && post.shop.branch].filter(Boolean).join(' ') || folder}`;
+  if (kindOf(folder) === 'photo') return '写真投稿：' + String(post.title || folder).replace(/\n/g, '');
   return '健康ニュース：' + String(post.cover.title).replace(/\n/g, '');
 }
 const posted = (folder) => fs.existsSync(path.join(POSTS, folder, 'posted.json'));
@@ -129,12 +130,17 @@ function comment(folder) {
   try { threads = fs.existsSync(tf) ? read(tf) : buildThreadTexts(post); } catch (e) { threads = []; threadsNote = '⚠ 作れませんでした：' + e.message; }
   const dry = process.env.DRY_OK === 'success' ? '✅ 画像URL・トークンの確認：問題なし' : `⚠ 画像URL・トークンの確認：失敗（${process.env.DRY_OK || '未実行'}）。Actions のログを確認してください`;
 
-  const taberu = kindOf(folder) === 'taberu';
+  const kind = kindOf(folder);
+  const taberu = kind === 'taberu';
+  const photo = kind === 'photo';
   const out = [
     '<!-- news-preview -->',
-    taberu ? `## 🍚 食べるラボのプレビュー：${folder}` : `## 📰 健康ニュースのプレビュー：${folder}`,
+    taberu ? `## 🍚 食べるラボのプレビュー：${folder}` : photo ? `## 📷 写真投稿のプレビュー：${folder}` : `## 📰 健康ニュースのプレビュー：${folder}`,
     `- ${dry}`,
-    ...(taberu ? [
+    ...(photo ? [
+      '- マージすると Instagram（カルーセル・リール）と Threads に投稿します（YouTube には上げません。アプリにも入れません）',
+      '- 投稿する時間：22時〜翌6時のマージは翌朝7時、19時30分〜20時30分のマージは20時30分、それ以外はすぐ',
+    ] : taberu ? [
       '- マージすると Instagram（カルーセル・リール）と Threads に投稿します（YouTube には上げません）',
       '- 投稿する時間：22時〜翌10時のマージは11時、19時30分〜20時30分のマージは20時30分、それ以外はすぐ',
     ] : stockSlot(post) ? [
@@ -157,7 +163,7 @@ function comment(folder) {
     `### Threads（${threadsNote}）`,
     ...threads.map((t, i) => `**${i + 1}投稿目**（${[...t].length}字）\n${block(t)}`),
     '',
-    ...(taberu ? [] : ['### YouTube ショートのタイトル', block(buildTitle(post)), '']),
+    ...(taberu || photo ? [] : ['### YouTube ショートのタイトル', block(buildTitle(post)), '']),
     `<sub>コミット ${sha.slice(0, 7)} のプレビュー。直したいときは、同じブランチに push すると作り直されます。</sub>`,
   ];
   return out.join('\n');
@@ -193,6 +199,7 @@ async function links(folder) {
   if (th && th.ids && th.ids.length >= 3) lines.push(`- Threads（3投稿）：${th.permalink || th.ids.join(', ')}`);
   else lines.push(`- ⚠ Threads：途中で止まりました（${th && th.ids ? th.ids.length : 0}/3）。続きは自動では出しません。出すときは Claude に「Threads の続きを出して」と頼むか、ワークフロー「Threads 連投」を folder=${folder} で実行してください`);
   if (kindOf(folder) === 'taberu') lines.push('- YouTube ショート：上げません（食べるラボ）');
+  else if (kindOf(folder) === 'photo') lines.push('- YouTube ショート：上げません（写真投稿）');
   else if (stockSlot(read(path.join(dir, 'post.json')))) lines.push('- YouTube ショート：上げません（気になるニュース）');
   else if (rec.youtubeId) lines.push(`- YouTube ショート：https://youtu.be/${rec.youtubeId}（${rec.youtubePrivacy || ''}）`);
   else lines.push(`- ⚠ YouTube ショート：アップロードされていません${rec.youtubeError ? '（' + rec.youtubeError + '）' : ''}`);

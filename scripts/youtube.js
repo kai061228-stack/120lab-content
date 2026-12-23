@@ -190,6 +190,7 @@ async function main() {
   // 気になるニュース（ストック式）は、YouTube の上限に余裕を持たせるため Instagram・Threads だけにする
   if (NEWS_SLOT[post.newsCategory]) { console.log(`▼ ${folder}：気になるニュース（${post.newsCategory}）は YouTube にはアップロードしません`); return; }
   if (post.category === '食べるラボ') { console.log(`▼ ${folder}：食べるラボは YouTube にはアップロードしません`); return; }
+  if (post.category === '写真') { console.log(`▼ ${folder}：写真投稿は YouTube にはアップロードしません`); return; }
   // post.json に "youtube": false がある投稿（アプリ紹介など）は YouTube に上げない
   if (post.youtube === false) { console.log(`▼ ${folder}：post.json の youtube: false のため、YouTube にはアップロードしません`); return; }
   const caption = fs.readFileSync(path.join(dir, 'caption.txt'), 'utf8').trim();

@@ -17,6 +17,7 @@ const { catKey, slotOf, TEMPLATE } = require('./queue-lib');
     process.exit(1);
   }
   const post = JSON.parse(fs.readFileSync(path.join(postDir, 'post.json'), 'utf8'));
+  if (catKey(post.category) === 'photo') return renderPhotos(postDir, post);
   // ひな形：post.json の "template"、なければカテゴリーで決まったもの（健康ニュース → news）、それ以外は carousel
   const cat = catKey(post.category);
   const tplName = post.template || TEMPLATE[cat] || 'carousel';
@@ -84,3 +85,32 @@ const { catKey, slotOf, TEMPLATE } = require('./queue-lib');
   fs.writeFileSync(path.join(postDir, 'caption.txt'), caption, 'utf8');
   console.log('作成: ' + path.join(postDir, 'caption.txt'));
 })();
+
+// 写真投稿（"category": "写真"）：ひな形を使わず、"photos" に書いた写真を順に 1080×1350（4:5）に収める
+//   写真は切り取らずに全体を見せ、余った部分は "background"（なければ薄いグレー）で埋める
+//   Instagram の API は縦長なら 4:5 までしか受け付けないため、スマホの画面写真などもこれで出せる
+async function renderPhotos(postDir, post) {
+  const list = Array.isArray(post.photos) ? post.photos : [];
+  if (!list.length) throw new Error('写真投稿の post.json に "photos": ["photo1.jpg", …] を書いてください');
+  if (list.length > 10) throw new Error('写真は10枚までです: ' + list.length + '枚');
+  const bg = post.background || '#EDEBE7';
+  const outDir = path.join(postDir, 'images');
+  fs.mkdirSync(outDir, { recursive: true });
+  for (const f of fs.readdirSync(outDir)) fs.unlinkSync(path.join(outDir, f));
+  const browser = await chromium.launch();
+  const page = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
+  for (let i = 0; i < list.length; i++) {
+    const src = path.join(postDir, list[i]);
+    if (!fs.existsSync(src)) throw new Error('写真が見つかりません: ' + src);
+    await page.setContent(`<!DOCTYPE html><html><body style="margin:0;width:1080px;height:1350px;background:${bg};display:flex;align-items:center;justify-content:center;overflow:hidden">
+      <img src="${toDataUrl(src)}" style="width:1080px;height:1350px;object-fit:contain;display:block"></body></html>`, { waitUntil: 'load' });
+    const file = path.join(outDir, String(i + 1).padStart(2, '0') + '.png');
+    await page.screenshot({ path: file });
+    await page.screenshot({ path: file.replace(/\.png$/, '.jpg'), type: 'jpeg', quality: 92 });
+    console.log('作成: ' + file);
+  }
+  await browser.close();
+  const caption = post.caption + '\n\n' + (post.hashtags || []).map((t) => '#' + t).join(' ');
+  fs.writeFileSync(path.join(postDir, 'caption.txt'), caption, 'utf8');
+  console.log('作成: ' + path.join(postDir, 'caption.txt'));
+}
