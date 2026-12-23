@@ -67,3 +67,9 @@ const taberu = posts.filter((p) => !p.posted && p.slot === 'taberu');
 console.log(`\n■ 食べるラボ（マージで投稿・未投稿 ${taberu.length}件）`);
 if (!taberu.length) console.log('  なし');
 taberu.forEach((p) => console.log(`  ${p.folder}`));
+
+// 写真投稿：予定表には入れない。プルリクエストをマージしたときに投稿する（未投稿のものだけ出す）
+const photos = posts.filter((p) => !p.posted && p.slot === 'photo');
+console.log(`\n■ 写真投稿（マージで投稿・未投稿 ${photos.length}件）`);
+if (!photos.length) console.log('  なし');
+photos.forEach((p) => console.log(`  ${p.folder}`));

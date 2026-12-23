@@ -130,6 +130,8 @@ function buildTaberuThreadTexts(post) {
 
 function buildThreadTexts(post) {
   if (post.category === '食べるラボ') return buildTaberuThreadTexts(post);
+  // 写真投稿は決まった形がないので、threads.json を手で書く
+  if (post.category === '写真') throw new Error('写真投稿は threads.json（3つの文章）を手で書いてください');
   if (Array.isArray(post.slides)) return buildNewsThreadTexts(post);
   const lines = post.caption.split('\n').map((l) => l.trim());
   const question = lines.find((l) => l) || oneLine(post.cover.title);

@@ -56,7 +56,9 @@ jobs:
           FOLDER: ${{ steps.find.outputs.folder }}
         run: |
           # 食べるラボ：スマホの大きな写真を縮めて、向きを直す（すでに小さい写真はそのまま）
-          if [ "$(node scripts/news-ci.js kind "$FOLDER")" = "taberu" ]; then node scripts/taberu-photo.js "posts/$FOLDER"; fi
+          # 写真投稿（"category": "写真"）も同じように縮めて向きを直す
+          kind=$(node scripts/news-ci.js kind "$FOLDER")
+          if [ "$kind" = "taberu" ] || [ "$kind" = "photo" ]; then node scripts/taberu-photo.js "posts/$FOLDER"; fi
           npm run render -- "posts/$FOLDER"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
