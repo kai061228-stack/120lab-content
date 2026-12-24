@@ -1,44 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-24",
+  "from": "2026-12-25",
   "days": [
-    {
-      "date": "2026-12-24",
-      "post": {
-        "folder": "2026-12-07-kisei-mimamori",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "帰省で\n見守りチェック",
-        "subtitle": "家族が気づける小さな変化",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kisei-mimamori/images/07.jpg"
-        ],
-        "summary": {
-          "title": "帰省で見ておきたいこと",
-          "items": [
-            "体重の変化",
-            "外出の回数",
-            "食事のむせ",
-            "古い製品の確認",
-            "困ったら相談"
-          ],
-          "note": "気づいたことは責めずに、\nやさしく聞いてみましょう。"
-        },
-        "sources": [
-          "健康長寿ネット",
-          "製品評価技術基盤機構（NITE）",
-          "国民生活センター"
-        ],
-        "sourcesText": "参考：健康長寿ネット「基本チェックリストとは」、製品評価技術基盤機構（NITE）「みんなで考えよう！高齢者の事故」（2024年）、国民生活センター「高齢者の消費者被害」"
-      }
-    },
     {
       "date": "2026-12-25",
       "post": {
@@ -280,6 +244,42 @@
           "厚生労働省"
         ],
         "sourcesText": "参考：ときがわ町「イスに座りながらできる体操」、厚生労働省「健康づくりのための身体活動・運動ガイド2023」"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "post": {
+        "folder": "2026-12-07-samusa-ketsuatsu",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "冬は血圧が\n上がりやすい",
+        "subtitle": "寒さと血圧の関係を知ろう",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-samusa-ketsuatsu/images/07.jpg"
+        ],
+        "summary": {
+          "title": "知っておきたいこと",
+          "items": [
+            "冬は血圧が高め",
+            "朝は上がりやすい",
+            "低い室温に注意",
+            "高齢の方は特に",
+            "朝の血圧を測る"
+          ],
+          "note": "血圧が高い日が続くときは、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "日本高血圧学会",
+          "国立循環器病研究センター",
+          "厚生労働省 e-健康づくりネット"
+        ],
+        "sourcesText": "参考：日本高血圧学会「冬こそ血圧朝活！」（2025年）、国立循環器病研究センター「高血圧」、厚生労働省 e-健康づくりネット「室温と高血圧、睡眠の関係」"
       }
     }
   ]
