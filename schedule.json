@@ -513,7 +513,8 @@
     "2026-12-26": {
       "folder": "2026-12-07-kikoe",
       "category": "知識",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2026-12-27": {
       "folder": "2026-12-23-nenmatsu-osake",
