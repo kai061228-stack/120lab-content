@@ -549,6 +549,61 @@
       "folder": "2026-12-07-shinnen-mokuhyou",
       "category": "啓発",
       "reason": "日付指定"
+    },
+    "2027-01-03": {
+      "folder": "2026-12-25-mini-squat",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2027-01-04": {
+      "folder": "2026-12-25-copd",
+      "category": "知識",
+      "reason": "日付指定"
+    },
+    "2027-01-05": {
+      "folder": "2026-12-25-kenshin-yotei",
+      "category": "啓発",
+      "reason": "日付指定"
+    },
+    "2027-01-06": {
+      "folder": "2026-12-25-okuchi-taisou",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2027-01-07": {
+      "folder": "2026-12-25-shinbou-saidou",
+      "category": "知識",
+      "reason": "日付指定"
+    },
+    "2027-01-08": {
+      "folder": "2026-12-25-ireba",
+      "category": "啓発",
+      "reason": "日付指定"
+    },
+    "2027-01-09": {
+      "folder": "2026-12-25-kabe-udetate",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2027-01-10": {
+      "folder": "2026-12-25-hakunaishou",
+      "category": "知識",
+      "reason": "日付指定"
+    },
+    "2027-01-11": {
+      "folder": "2026-12-25-unten-soudan",
+      "category": "啓発",
+      "reason": "日付指定"
+    },
+    "2027-01-12": {
+      "folder": "2026-12-25-suwatte-hineri",
+      "category": "運動",
+      "reason": "日付指定"
+    },
+    "2027-01-13": {
+      "folder": "2026-12-25-aso",
+      "category": "知識",
+      "reason": "日付指定"
     }
   },
   "evening": {
