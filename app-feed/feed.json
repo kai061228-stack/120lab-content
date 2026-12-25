@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-25",
+  "from": "2026-12-26",
   "days": [
-    {
-      "date": "2026-12-25",
-      "post": {
-        "folder": "2026-12-07-momo-age",
-        "category": "運動",
-        "categoryKey": "exercise",
-        "title": "座って\n太もも上げ",
-        "subtitle": "いすでできる足の筋力づくり",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-momo-age/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "足の筋力を保つ",
-            "背中を離して座る",
-            "ももを上げる",
-            "左右交互に10回",
-            "息を止めない"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "健康長寿ネット",
-          "ときがわ町"
-        ],
-        "sourcesText": "参考：健康長寿ネット「レジスタンス運動の効果と方法」、ときがわ町「イスに座りながらできる体操」"
-      }
-    },
     {
       "date": "2026-12-26",
       "post": {
@@ -280,6 +245,41 @@
           "厚生労働省 e-健康づくりネット"
         ],
         "sourcesText": "参考：日本高血圧学会「冬こそ血圧朝活！」（2025年）、国立循環器病研究センター「高血圧」、厚生労働省 e-健康づくりネット「室温と高血圧、睡眠の関係」"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "post": {
+        "folder": "2026-12-07-shinnen-mokuhyou",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "新年の目標は\n小さく決める",
+        "subtitle": "今より10分多く動くことから",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/07.jpg"
+        ],
+        "summary": {
+          "title": "今年の目標の立て方",
+          "items": [
+            "できることから",
+            "今より10分多く",
+            "少しでも動く",
+            "周りに伝える",
+            "また始めればよい"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "厚生労働省",
+          "e-ヘルスネット"
+        ],
+        "sourcesText": "参考：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、e-ヘルスネット「行動変容ステージモデル」"
       }
     }
   ]
