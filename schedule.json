@@ -700,6 +700,41 @@
       "folder": "2026-10-11-vitamin-08-d",
       "category": "栄養",
       "reason": "日付指定"
+    },
+    "2026-12-27": {
+      "folder": "2026-12-23-mineral-01-na",
+      "category": "栄養",
+      "reason": "日付指定"
+    },
+    "2026-12-28": {
+      "folder": "2026-12-23-mineral-02-k",
+      "category": "栄養",
+      "reason": "日付指定"
+    },
+    "2026-12-29": {
+      "folder": "2026-12-23-mineral-03-ca",
+      "category": "栄養",
+      "reason": "日付指定"
+    },
+    "2026-12-30": {
+      "folder": "2026-12-23-mineral-04-mg",
+      "category": "栄養",
+      "reason": "日付指定"
+    },
+    "2026-12-31": {
+      "folder": "2026-12-23-mineral-05-p",
+      "category": "栄養",
+      "reason": "日付指定"
+    },
+    "2027-01-01": {
+      "folder": "2026-12-23-mineral-06-fe",
+      "category": "栄養",
+      "reason": "日付指定"
+    },
+    "2027-01-02": {
+      "folder": "2026-12-23-mineral-07-zn",
+      "category": "栄養",
+      "reason": "日付指定"
     }
   },
   "newsCare": {
