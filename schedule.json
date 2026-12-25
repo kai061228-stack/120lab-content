@@ -1138,6 +1138,13 @@
       "created": "2026-12-22",
       "expires": "2027-01-01",
       "posted": true
+    },
+    "2026-12-25": {
+      "folder": "2026-12-25-news-kinniku",
+      "category": "健康",
+      "reason": "ストック",
+      "created": "2026-12-25",
+      "expires": "2027-01-04"
     }
   },
   "newsAi": {
