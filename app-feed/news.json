@@ -1,30 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-26",
+  "from": "2026-12-27",
   "items": [
-    {
-      "folder": "2026-12-15-news-rhythm",
-      "title": "眠りと\n生活リズム\n認知症に差？",
-      "category": "健康",
-      "images": [
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3b3708775d4b34a8d52df8cbc60ca1953907d9b8/posts/2026-12-15-news-rhythm/images/01.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3b3708775d4b34a8d52df8cbc60ca1953907d9b8/posts/2026-12-15-news-rhythm/images/02.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3b3708775d4b34a8d52df8cbc60ca1953907d9b8/posts/2026-12-15-news-rhythm/images/03.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3b3708775d4b34a8d52df8cbc60ca1953907d9b8/posts/2026-12-15-news-rhythm/images/04.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3b3708775d4b34a8d52df8cbc60ca1953907d9b8/posts/2026-12-15-news-rhythm/images/05.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3b3708775d4b34a8d52df8cbc60ca1953907d9b8/posts/2026-12-15-news-rhythm/images/06.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3b3708775d4b34a8d52df8cbc60ca1953907d9b8/posts/2026-12-15-news-rhythm/images/07.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3b3708775d4b34a8d52df8cbc60ca1953907d9b8/posts/2026-12-15-news-rhythm/images/08.jpg"
-      ],
-      "sources": [
-        "JAMA Network Open",
-        "厚生労働省"
-      ],
-      "sourcesText": "参考：JAMA Network Open「Sleep-Wake Cycle Profiles and Incident Dementia and Cognitive Decline in Older Adults」（2026年）、厚生労働省「健康づくりのための睡眠ガイド2023」",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-26"
-    },
     {
       "folder": "2026-12-16-news-ryouri",
       "title": "家で料理\nする人は\n認知症が少ない？",

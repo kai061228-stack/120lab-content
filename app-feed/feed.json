@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-26",
+  "from": "2026-12-27",
   "days": [
-    {
-      "date": "2026-12-26",
-      "post": {
-        "folder": "2026-12-07-kikoe",
-        "category": "知識",
-        "categoryKey": "knowledge",
-        "title": "聞こえの\n変化に気づく",
-        "subtitle": "年齢による難聴のサイン",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-kikoe/images/07.jpg"
-        ],
-        "summary": {
-          "title": "知っておきたいこと",
-          "items": [
-            "高い音から変化",
-            "聞き違いが増える",
-            "聞き返しが多い",
-            "家族が気づくことも",
-            "早めに耳鼻科へ"
-          ],
-          "note": "聞こえが気になるときは、\n耳鼻科にご相談ください。"
-        },
-        "sources": [
-          "健康長寿ネット",
-          "滋賀県"
-        ],
-        "sourcesText": "参考：健康長寿ネット「難聴」、滋賀県「高齢者の聞こえについて」"
-      }
-    },
     {
       "date": "2026-12-27",
       "post": {
@@ -280,6 +245,42 @@
           "e-ヘルスネット"
         ],
         "sourcesText": "参考：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、e-ヘルスネット「行動変容ステージモデル」"
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "post": {
+        "folder": "2026-12-25-mini-squat",
+        "category": "運動",
+        "categoryKey": "exercise",
+        "title": "いすを支えに\nミニスクワット",
+        "subtitle": "浅く曲げるだけの足の筋力づくり",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-mini-squat/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-mini-squat/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-mini-squat/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-mini-squat/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-mini-squat/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-mini-squat/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-mini-squat/images/07.jpg"
+        ],
+        "summary": {
+          "title": "スクワットのコツ",
+          "items": [
+            "いすの背につかまる",
+            "お尻を後ろに引く",
+            "ひざはつま先まで",
+            "息を止めない",
+            "5〜6回を1日3回"
+          ],
+          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
+        },
+        "sources": [
+          "健康長寿ネット",
+          "うるま市の介護予防の運動資料",
+          "富山市の介護予防体操"
+        ],
+        "sourcesText": "参考：健康長寿ネット「ロコモティブシンドロームの治療」、うるま市の介護予防の運動資料、富山市の介護予防体操"
       }
     }
   ]
