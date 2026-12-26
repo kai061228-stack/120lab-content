@@ -962,6 +962,13 @@
       "created": "2026-12-21",
       "expires": "2026-12-31",
       "posted": true
+    },
+    "2026-12-26": {
+      "folder": "2026-12-26-news-gyakutai",
+      "category": "医療・介護",
+      "reason": "ストック",
+      "created": "2026-12-26",
+      "expires": "2027-01-05"
     }
   },
   "newsHealth": {
