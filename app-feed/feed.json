@@ -1,42 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-27",
+  "from": "2026-12-28",
   "days": [
-    {
-      "date": "2026-12-27",
-      "post": {
-        "folder": "2026-12-23-nenmatsu-osake",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "年末年始の\nお酒は控えめに",
-        "subtitle": "楽しく飲むための5つの工夫",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/2b8b5f349519245b4f70df591f8376f298e2b586/posts/2026-12-23-nenmatsu-osake/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/2b8b5f349519245b4f70df591f8376f298e2b586/posts/2026-12-23-nenmatsu-osake/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/2b8b5f349519245b4f70df591f8376f298e2b586/posts/2026-12-23-nenmatsu-osake/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/2b8b5f349519245b4f70df591f8376f298e2b586/posts/2026-12-23-nenmatsu-osake/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/2b8b5f349519245b4f70df591f8376f298e2b586/posts/2026-12-23-nenmatsu-osake/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/2b8b5f349519245b4f70df591f8376f298e2b586/posts/2026-12-23-nenmatsu-osake/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/2b8b5f349519245b4f70df591f8376f298e2b586/posts/2026-12-23-nenmatsu-osake/images/07.jpg"
-        ],
-        "summary": {
-          "title": "お酒を楽しむ前に",
-          "items": [
-            "酔いやすさを知る",
-            "お酒の量を数える",
-            "量を先に決める",
-            "食事と水を一緒に",
-            "飲んだら入浴しない"
-          ],
-          "note": "持病や服薬のある方は、\n主治医にご相談ください。"
-        },
-        "sources": [
-          "厚生労働省"
-        ],
-        "sourcesText": "参考：厚生労働省「健康に配慮した飲酒に関するガイドライン」（2024年）"
-      }
-    },
     {
       "date": "2026-12-28",
       "post": {
@@ -281,6 +247,42 @@
           "富山市の介護予防体操"
         ],
         "sourcesText": "参考：健康長寿ネット「ロコモティブシンドロームの治療」、うるま市の介護予防の運動資料、富山市の介護予防体操"
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "post": {
+        "folder": "2026-12-25-copd",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "息切れと\nたばこの病気",
+        "subtitle": "COPD（慢性閉塞性肺疾患）",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-copd/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-copd/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-copd/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-copd/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-copd/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-copd/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-copd/images/07.jpg"
+        ],
+        "summary": {
+          "title": "COPDを知るポイント",
+          "items": [
+            "たばこの煙が主な原因",
+            "12人に1人と推定",
+            "息切れ・せき・たん",
+            "冬は感染に注意",
+            "禁煙と早めの検査"
+          ],
+          "note": "息切れやせきが続く方は、\n早めに医療機関にご相談ください。"
+        },
+        "sources": [
+          "日本呼吸器学会",
+          "埼玉県",
+          "長野県の資料"
+        ],
+        "sourcesText": "参考：日本呼吸器学会「慢性閉塞性肺疾患（COPD）」、埼玉県「COPDは肺の生活習慣病です」、長野県の資料"
       }
     }
   ]

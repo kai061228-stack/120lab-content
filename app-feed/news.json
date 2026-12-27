@@ -1,29 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-27",
+  "from": "2026-12-28",
   "items": [
-    {
-      "folder": "2026-12-16-news-ryouri",
-      "title": "家で料理\nする人は\n認知症が少ない？",
-      "category": "健康",
-      "images": [
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/ed7c1dc95c2642187a953e2a83dd99ba480253b9/posts/2026-12-16-news-ryouri/images/01.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/ed7c1dc95c2642187a953e2a83dd99ba480253b9/posts/2026-12-16-news-ryouri/images/02.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/ed7c1dc95c2642187a953e2a83dd99ba480253b9/posts/2026-12-16-news-ryouri/images/03.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/ed7c1dc95c2642187a953e2a83dd99ba480253b9/posts/2026-12-16-news-ryouri/images/04.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/ed7c1dc95c2642187a953e2a83dd99ba480253b9/posts/2026-12-16-news-ryouri/images/05.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/ed7c1dc95c2642187a953e2a83dd99ba480253b9/posts/2026-12-16-news-ryouri/images/06.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/ed7c1dc95c2642187a953e2a83dd99ba480253b9/posts/2026-12-16-news-ryouri/images/07.jpg",
-        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/ed7c1dc95c2642187a953e2a83dd99ba480253b9/posts/2026-12-16-news-ryouri/images/08.jpg"
-      ],
-      "sources": [
-        "Journal of Epidemiology and Community Health"
-      ],
-      "sourcesText": "参考：Journal of Epidemiology and Community Health「Home cooking, cooking skills and dementia requiring long-term care: a population-based cohort study in Japan」（2026年）",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-27"
-    },
     {
       "folder": "2026-12-17-news-ofuro",
       "title": "冬のお風呂\n約5人に1人\n眠くなった？",
@@ -91,6 +70,26 @@
       "sourcesText": "参考：International Journal of Food Sciences and Nutrition「Sarcopenia, obesity, sarcopenic obesity and dementia risk」（2026年）、カーティン大学（2026年）",
       "startDate": "2026-12-26",
       "endDate": "2027-01-05"
+    },
+    {
+      "folder": "2026-12-27-news-kaigoriso",
+      "title": "親の介護\n理想は\nプロ中心へ",
+      "category": "医療・介護",
+      "images": [
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/733e0ca09975d8bdb1aeadcc9ea768e5a464f00e/posts/2026-12-27-news-kaigoriso/images/01.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/733e0ca09975d8bdb1aeadcc9ea768e5a464f00e/posts/2026-12-27-news-kaigoriso/images/02.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/733e0ca09975d8bdb1aeadcc9ea768e5a464f00e/posts/2026-12-27-news-kaigoriso/images/03.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/733e0ca09975d8bdb1aeadcc9ea768e5a464f00e/posts/2026-12-27-news-kaigoriso/images/04.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/733e0ca09975d8bdb1aeadcc9ea768e5a464f00e/posts/2026-12-27-news-kaigoriso/images/05.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/733e0ca09975d8bdb1aeadcc9ea768e5a464f00e/posts/2026-12-27-news-kaigoriso/images/06.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/733e0ca09975d8bdb1aeadcc9ea768e5a464f00e/posts/2026-12-27-news-kaigoriso/images/07.jpg"
+      ],
+      "sources": [
+        "厚生労働省"
+      ],
+      "sourcesText": "参考：厚生労働省「令和6年社会保障に関する意識調査」（2026年）",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-07"
     }
   ]
 }

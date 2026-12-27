@@ -972,6 +972,13 @@
       "created": "2026-12-26",
       "expires": "2027-01-05",
       "posted": true
+    },
+    "2026-12-28": {
+      "folder": "2026-12-27-news-kaigoriso",
+      "category": "医療・介護",
+      "reason": "ストック",
+      "created": "2026-12-27",
+      "expires": "2027-01-06"
     }
   },
   "newsHealth": {
