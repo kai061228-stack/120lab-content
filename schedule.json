@@ -768,7 +768,8 @@
     "2026-12-28": {
       "folder": "2026-12-23-mineral-02-k",
       "category": "栄養",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2026-12-29": {
       "folder": "2026-12-23-mineral-03-ca",
