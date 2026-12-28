@@ -1,42 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2026-12-28",
+  "from": "2026-12-29",
   "days": [
-    {
-      "date": "2026-12-28",
-      "post": {
-        "folder": "2026-12-07-oshiri-age",
-        "category": "運動",
-        "categoryKey": "exercise",
-        "title": "寝たまま\nお尻上げ",
-        "subtitle": "布団の上でできる筋力づくり",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-oshiri-age/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-oshiri-age/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-oshiri-age/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-oshiri-age/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-oshiri-age/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-oshiri-age/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-oshiri-age/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今日からできること",
-          "items": [
-            "うしろ側の筋肉",
-            "ひざを立てて寝る",
-            "腰を反らさない",
-            "10秒止める",
-            "息を止めない"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "健康長寿ネット"
-        ],
-        "sourcesText": "参考：健康長寿ネット「レジスタンス運動の効果と方法」"
-      }
-    },
     {
       "date": "2026-12-29",
       "post": {
@@ -283,6 +249,40 @@
           "長野県の資料"
         ],
         "sourcesText": "参考：日本呼吸器学会「慢性閉塞性肺疾患（COPD）」、埼玉県「COPDは肺の生活習慣病です」、長野県の資料"
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "post": {
+        "folder": "2026-12-25-kenshin-yotei",
+        "category": "啓発",
+        "categoryKey": "awareness",
+        "title": "今年の健診\n予定を立てよう",
+        "subtitle": "健診・がん検診を忘れない工夫",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-kenshin-yotei/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-kenshin-yotei/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-kenshin-yotei/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-kenshin-yotei/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-kenshin-yotei/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-kenshin-yotei/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-kenshin-yotei/images/07.jpg"
+        ],
+        "summary": {
+          "title": "健診の予定を立てよう",
+          "items": [
+            "早く知るための検診",
+            "肺・大腸は毎年",
+            "胃などは2年に1回",
+            "75歳以上の健診も",
+            "カレンダーに書く"
+          ],
+          "note": "気になる症状がある方は、検診を\n待たずに医療機関へ。"
+        },
+        "sources": [
+          "厚生労働省"
+        ],
+        "sourcesText": "参考：厚生労働省「がん検診」の資料、厚生労働省「特定健診・特定保健指導について」「後期高齢者の質問票の解説と留意事項」"
       }
     }
   ]
