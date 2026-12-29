@@ -1286,6 +1286,13 @@
       "created": "2026-12-06",
       "expires": "2026-12-16",
       "posted": true
+    },
+    "2026-12-29": {
+      "folder": "2026-12-29-news-aisoudan",
+      "category": "AI",
+      "reason": "ストック",
+      "created": "2026-12-29",
+      "expires": "2027-01-08"
     }
   }
 }

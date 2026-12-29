@@ -67,6 +67,28 @@
       "sourcesText": "参考：厚生労働省「令和6年社会保障に関する意識調査」（2026年）",
       "startDate": "2026-12-28",
       "endDate": "2027-01-07"
+    },
+    {
+      "folder": "2026-12-29-news-aisoudan",
+      "title": "AIの助言\n「でも」で\n変わる？",
+      "category": "AI",
+      "images": [
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8a7299c71bc13f5fe4d2214d66d60618defe9b58/posts/2026-12-29-news-aisoudan/images/01.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8a7299c71bc13f5fe4d2214d66d60618defe9b58/posts/2026-12-29-news-aisoudan/images/02.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8a7299c71bc13f5fe4d2214d66d60618defe9b58/posts/2026-12-29-news-aisoudan/images/03.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8a7299c71bc13f5fe4d2214d66d60618defe9b58/posts/2026-12-29-news-aisoudan/images/04.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8a7299c71bc13f5fe4d2214d66d60618defe9b58/posts/2026-12-29-news-aisoudan/images/05.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8a7299c71bc13f5fe4d2214d66d60618defe9b58/posts/2026-12-29-news-aisoudan/images/06.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8a7299c71bc13f5fe4d2214d66d60618defe9b58/posts/2026-12-29-news-aisoudan/images/07.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/8a7299c71bc13f5fe4d2214d66d60618defe9b58/posts/2026-12-29-news-aisoudan/images/08.jpg"
+      ],
+      "sources": [
+        "Science",
+        "ハーバード大学医学部"
+      ],
+      "sourcesText": "参考：Science「Abandonment of safe medical advice by large language models under patient resistance」（2026年）、ハーバード大学医学部（2026年）",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-09"
     }
   ]
 }
