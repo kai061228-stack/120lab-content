@@ -543,7 +543,8 @@
     "2026-12-31": {
       "folder": "2026-12-07-suwatte-zenshin",
       "category": "運動",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2027-01-01": {
       "folder": "2026-12-07-samusa-ketsuatsu",
