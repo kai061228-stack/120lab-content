@@ -549,7 +549,8 @@
     "2027-01-01": {
       "folder": "2026-12-07-samusa-ketsuatsu",
       "category": "知識",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2027-01-02": {
       "folder": "2026-12-07-shinnen-mokuhyou",
