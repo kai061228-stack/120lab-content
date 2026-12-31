@@ -796,7 +796,8 @@
     "2027-01-01": {
       "folder": "2026-12-23-mineral-06-fe",
       "category": "栄養",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2027-01-02": {
       "folder": "2026-12-23-mineral-07-zn",
