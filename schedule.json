@@ -990,6 +990,13 @@
       "created": "2026-12-27",
       "expires": "2027-01-06",
       "posted": true
+    },
+    "2027-01-01": {
+      "folder": "2027-01-01-news-undoanzen",
+      "category": "医療・介護",
+      "reason": "ストック",
+      "created": "2027-01-01",
+      "expires": "2027-01-11"
     }
   },
   "newsHealth": {

@@ -89,6 +89,28 @@
       "sourcesText": "参考：Science「Abandonment of safe medical advice by large language models under patient resistance」（2026年）、ハーバード大学医学部（2026年）",
       "startDate": "2026-12-30",
       "endDate": "2027-01-09"
+    },
+    {
+      "folder": "2027-01-01-news-undoanzen",
+      "title": "ジム通い\n安全に\n続けるには",
+      "category": "医療・介護",
+      "images": [
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3cd56d5903c93f8532685f03d9f7e9c094c87e56/posts/2027-01-01-news-undoanzen/images/01.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3cd56d5903c93f8532685f03d9f7e9c094c87e56/posts/2027-01-01-news-undoanzen/images/02.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3cd56d5903c93f8532685f03d9f7e9c094c87e56/posts/2027-01-01-news-undoanzen/images/03.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3cd56d5903c93f8532685f03d9f7e9c094c87e56/posts/2027-01-01-news-undoanzen/images/04.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3cd56d5903c93f8532685f03d9f7e9c094c87e56/posts/2027-01-01-news-undoanzen/images/05.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3cd56d5903c93f8532685f03d9f7e9c094c87e56/posts/2027-01-01-news-undoanzen/images/06.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3cd56d5903c93f8532685f03d9f7e9c094c87e56/posts/2027-01-01-news-undoanzen/images/07.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/3cd56d5903c93f8532685f03d9f7e9c094c87e56/posts/2027-01-01-news-undoanzen/images/08.jpg"
+      ],
+      "sources": [
+        "日本理学療法士協会・日本理学療法学会連合",
+        "消費者庁"
+      ],
+      "sourcesText": "参考：日本理学療法士協会・日本理学療法学会連合「フィットネス・パーソナルトレーニングを含む運動指導サービスにおける消費者安全確保に関する提言」（2026年）、消費者庁（2026年）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-12"
     }
   ]
 }
