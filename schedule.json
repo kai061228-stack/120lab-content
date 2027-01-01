@@ -555,7 +555,8 @@
     "2027-01-02": {
       "folder": "2026-12-07-shinnen-mokuhyou",
       "category": "啓発",
-      "reason": "日付指定"
+      "reason": "日付指定",
+      "posted": true
     },
     "2027-01-03": {
       "folder": "2026-12-25-mini-squat",
