@@ -1,43 +1,8 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "from": "2027-01-02",
+  "from": "2027-01-03",
   "days": [
-    {
-      "date": "2027-01-02",
-      "post": {
-        "folder": "2026-12-07-shinnen-mokuhyou",
-        "category": "啓発",
-        "categoryKey": "awareness",
-        "title": "新年の目標は\n小さく決める",
-        "subtitle": "今より10分多く動くことから",
-        "images": [
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/01.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/02.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/03.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/04.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/05.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/06.jpg",
-          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/e083dfc2ec7642b5f3bb0e0545676e6f67b45a3e/posts/2026-12-07-shinnen-mokuhyou/images/07.jpg"
-        ],
-        "summary": {
-          "title": "今年の目標の立て方",
-          "items": [
-            "できることから",
-            "今より10分多く",
-            "少しでも動く",
-            "周りに伝える",
-            "また始めればよい"
-          ],
-          "note": "痛みやふらつきがある方は、\nかかりつけ医にご相談ください。"
-        },
-        "sources": [
-          "厚生労働省",
-          "e-ヘルスネット"
-        ],
-        "sourcesText": "参考：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、e-ヘルスネット「行動変容ステージモデル」"
-      }
-    },
     {
       "date": "2027-01-03",
       "post": {
@@ -284,6 +249,40 @@
           "健康長寿ネット"
         ],
         "sourcesText": "参考：徳島市保健センターの資料、厚生労働省「高齢者を対象にした運動プログラム」、健康長寿ネット「レジスタンス運動の効果と方法」"
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "post": {
+        "folder": "2026-12-25-hakunaishou",
+        "category": "知識",
+        "categoryKey": "knowledge",
+        "title": "白内障と\n見えにくさ",
+        "subtitle": "転ばないための気づきと工夫",
+        "images": [
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-hakunaishou/images/01.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-hakunaishou/images/02.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-hakunaishou/images/03.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-hakunaishou/images/04.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-hakunaishou/images/05.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-hakunaishou/images/06.jpg",
+          "https://raw.githubusercontent.com/kai061228-stack/120lab-content/caaa61a0098643c2b2d196445560f259339cbaf5/posts/2026-12-25-hakunaishou/images/07.jpg"
+        ],
+        "summary": {
+          "title": "白内障を知るポイント",
+          "items": [
+            "目のレンズがにごる",
+            "80歳代はほぼ全員",
+            "かすみ・まぶしさ",
+            "足元を明るくする",
+            "早めに眼科へ"
+          ],
+          "note": "急に見えにくくなった、目が痛い\nときは、早めに眼科へ。"
+        },
+        "sources": [
+          "健康長寿ネット"
+        ],
+        "sourcesText": "参考：健康長寿ネット「白内障の原因」「白内障の症状」「転倒」"
       }
     }
   ]
