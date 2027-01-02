@@ -111,6 +111,27 @@
       "sourcesText": "参考：日本理学療法士協会・日本理学療法学会連合「フィットネス・パーソナルトレーニングを含む運動指導サービスにおける消費者安全確保に関する提言」（2026年）、消費者庁（2026年）",
       "startDate": "2027-01-02",
       "endDate": "2027-01-12"
+    },
+    {
+      "folder": "2027-01-02-news-ainarisumashi",
+      "title": "その声と顔\n本物？\nAI詐欺",
+      "category": "AI",
+      "images": [
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/b2c524877c7ed980e79ffb80eefd04fd80f4fe77/posts/2027-01-02-news-ainarisumashi/images/01.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/b2c524877c7ed980e79ffb80eefd04fd80f4fe77/posts/2027-01-02-news-ainarisumashi/images/02.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/b2c524877c7ed980e79ffb80eefd04fd80f4fe77/posts/2027-01-02-news-ainarisumashi/images/03.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/b2c524877c7ed980e79ffb80eefd04fd80f4fe77/posts/2027-01-02-news-ainarisumashi/images/04.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/b2c524877c7ed980e79ffb80eefd04fd80f4fe77/posts/2027-01-02-news-ainarisumashi/images/05.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/b2c524877c7ed980e79ffb80eefd04fd80f4fe77/posts/2027-01-02-news-ainarisumashi/images/06.jpg",
+        "https://raw.githubusercontent.com/kai061228-stack/120lab-content/b2c524877c7ed980e79ffb80eefd04fd80f4fe77/posts/2027-01-02-news-ainarisumashi/images/07.jpg"
+      ],
+      "sources": [
+        "警視庁",
+        "警察庁"
+      ],
+      "sourcesText": "参考：警視庁「巧妙化するサイバー脅威とAIの悪用」（2026年）、警察庁「SNS等で著名人になりすました広告による詐欺にご注意ください」（2026年）",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-13"
     }
   ]
 }
